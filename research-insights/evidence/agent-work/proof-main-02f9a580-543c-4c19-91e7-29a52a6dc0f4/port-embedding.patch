@@ -1,0 +1,12 @@
+--- a/FiniteGraphFreeGroup/TopologicalCover.lean
++++ b/FiniteGraphFreeGroup/TopologicalCover.lean
+@@ -73,7 +73,8 @@
+     · by_cases hright : (graphEdgeUnderlying e).right = v
+       · simp only [hleft, hright, true_and]
+         change IsOpen {t : I | t < graphHalf ∨ graphHalf < t}
+-        exact isOpen_Iio.union isOpen_Ioi
++        exact (isOpen_Iio : IsOpen (Set.Iio (graphHalf : I))).union
++          (isOpen_Ioi : IsOpen (Set.Ioi (graphHalf : I)))
+       · simp only [hleft, hright, true_and, false_and, or_false]
+         change IsOpen {t : I | t < graphHalf}
+         exact isOpen_Iio

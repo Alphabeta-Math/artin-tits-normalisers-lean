@@ -1,0 +1,14 @@
+import FiniteCWInterface
+import AlgebraInfrastructure
+import ExactEndpoint
+
+#print axioms ScalarExtension.differential_cast
+#print axioms ScalarExtension.cast_boundary
+#print axioms ScalarExtension.extensionMap_tmul
+#print axioms ScalarExtension.dualExtensionMap_bijective
+#print axioms ScalarExtension.extension_bijective_of_pairings
+#print axioms ScalarExtension.kernelBaseChange
+#print axioms ScalarExtension.quotientTransport_tmul
+#print axioms ScalarExtension.finiteFunctionBaseChange_tmul
+#print axioms ScalarExtension.flatHomologyIso
+#print axioms acceptedScalarSubtask

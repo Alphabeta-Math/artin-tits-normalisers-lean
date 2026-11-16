@@ -1,0 +1,16 @@
+import Mathlib
+#check Fin.sum_univ_add
+#check Fin.sum_univ_castSucc
+#check Fin.sum_univ_succ
+#check Fin.castAdd
+#check Fin.natAdd
+#check Fin.val_natAdd
+#check Fin.cast_val_eq_self
+#check ContinuousMap.comp_assoc
+#check Submodule.Quotient.eq_zero_iff_mem
+#check Submodule.Quotient.mk_eq_mk
+#check Submodule.Quotient.mk_eq_zero
+#check LinearMap.liftQ₂
+#check LinearMap.liftQ₂_mk
+#check Finset.sum_congr
+#check Eq.ndrec

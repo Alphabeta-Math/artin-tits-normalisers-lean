@@ -1,0 +1,28 @@
+{
+  "source_sha256": "6dbc876d749487bfa985a58d54c20aad5341c96ab440c24ae5805b43ab0eaed5",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/PuncturedComplexLineDegreeOneExactness.olean",
+      "ResearchProofs/PuncturedComplexLineDegreeOneExactness.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/PuncturedComplexLineDegreeOneExactness-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "ResearchProofs/PuncturedComplexLineDegreeOneExactness.lean:16:256: warning: Variable name `hi` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hi\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'PuncturedComplexLineDegreeOneExactness' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

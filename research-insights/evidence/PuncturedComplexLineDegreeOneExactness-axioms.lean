@@ -1,0 +1,2 @@
+import ResearchProofs.PuncturedComplexLineDegreeOneExactness
+#print axioms PuncturedComplexLineDegreeOneExactness

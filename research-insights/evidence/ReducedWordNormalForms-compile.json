@@ -1,0 +1,28 @@
+{
+  "source_sha256": "2a6cb43bb7ee34c2b35447ce65ec2ea63cfa2564042a56d0cb1a065a0c366937",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/ReducedWordNormalForms.olean",
+      "ResearchProofs/ReducedWordNormalForms.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/ReducedWordNormalForms-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'ReducedWordNormalForms' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

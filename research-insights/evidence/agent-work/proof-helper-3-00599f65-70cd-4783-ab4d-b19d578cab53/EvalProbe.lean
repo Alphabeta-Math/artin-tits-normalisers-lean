@@ -1,0 +1,9 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#print CategoryTheory.evaluationUncurried
+#print CategoryTheory.Functor.prod'
+#print SSet.ι₀
+#print SSet.lift
+#check CategoryTheory.Functor.ext

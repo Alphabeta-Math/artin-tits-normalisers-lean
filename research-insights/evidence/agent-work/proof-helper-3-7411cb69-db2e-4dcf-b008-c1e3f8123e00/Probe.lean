@@ -1,0 +1,21 @@
+import Mathlib
+set_option autoImplicit false
+#check Submodule.dualLift
+#check Submodule.dualLift_apply
+#check Submodule.dualLift_rightInverse
+#check LinearIndependent.repr_self
+#check Finsupp.lapply
+#check Finsupp.lapply_apply
+#check Module.evalEquiv_apply
+#check LinearMap.pi
+#check LinearIndependent.linearCombination
+#check linearIndependent_iff
+#check Matrix.det_ne_zero_iff
+#check Finset.sum_pos_iff
+#print Matrix.IsUpperTriangular
+#check Matroid.IsCircuit.nonempty
+#check Set.Finite.toFinset
+#check Set.toFinset_nonempty
+#check Finset.coe_sort_coe
+#check List.eq_of_perm_of_sorted
+#check StrictMono.id_le

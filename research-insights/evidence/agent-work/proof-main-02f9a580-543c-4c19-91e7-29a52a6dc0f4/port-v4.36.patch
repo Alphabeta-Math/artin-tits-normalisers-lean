@@ -1,0 +1,130 @@
+--- a/FiniteGraphFreeGroup/Proof.lean
++++ b/FiniteGraphFreeGroup/Proof.lean
+@@ -24,7 +24,7 @@
+ lemma no_reverse_edges {V : Type u} [Quiver.{u} V]
+     (T : WideSubquiver (Symmetrify V)) [hT : @Arborescence T T.quiver]
+     {a b : V} (e : @Quiver.Hom V _ a b)
+-    (h₁ : T a b (Sum.inl e)) (h₂ : T b a (Sum.inr e)) : False := by
++    (h₁ : Sum.inl e ∈ T a b) (h₂ : Sum.inr e ∈ T b a) : False := by
+   let p : @Quiver.Path T T.quiver hT.root a := (hT.uniquePath a).default
+   let q : @Quiver.Path T T.quiver hT.root b := (hT.uniquePath b).default
+   let f : @Quiver.Hom T T.quiver a b := ⟨Sum.inl e, h₁⟩
+--- a/FiniteGraphFreeGroup/Realization.lean
++++ b/FiniteGraphFreeGroup/Realization.lean
+@@ -206,7 +206,7 @@
+   toFun s :=
+     ⟨(1 - (s : ℝ)) * (t : ℝ),
+       unitInterval.mul_mem
+-        ⟨unitInterval.one_minus_nonneg s, unitInterval.one_minus_le_one s⟩ t.2⟩
++        ⟨unitInterval.one_sub_nonneg s, by linarith [s.2.1]⟩ t.2⟩
+   continuous_toFun := by fun_prop
+ 
+ @[simp]
+--- a/FiniteGraphFreeGroup/TopologicalComparison.lean
++++ b/FiniteGraphFreeGroup/TopologicalComparison.lean
+@@ -1497,7 +1497,7 @@
+     (root : V) (γ : Path (graphVertex root) (graphVertex root)) :
+     ∃ p : @Quiver.Path (Symmetrify V) (Quiver.symmetrifyQuiver V)
+         (show Symmetrify V from root) root,
+-      graphCombinatorialToTopological root (graphBaseSymPathValue p) =
++      graphCombinatorialToTopological root (.of (graphBaseSymPathValue (V := V) p)) =
+         FundamentalGroup.fromPath (Path.Homotopic.Quotient.mk γ) := by
+   let P := graphCoverRealizationProjection root
+   let cov := graphCoverRealizationProjection_isCovering root
+@@ -1569,10 +1569,12 @@
+     rw [← hLmap]
+     exact hcast
+   refine ⟨p, ?_⟩
++  apply CategoryTheory.End.ext
+   change (graphFreeGroupoidToTopological (V := V)).map
+-      (graphBaseSymPathValue p) = _
++      (graphBaseSymPathValue (V := V) p) = _
+   rw [graphFreeGroupoidToTopological_map_path]
+-  apply congrArg FundamentalGroup.fromPath
++  change Path.Homotopic.Quotient.mk (@graphRealizationQuiverPath V _ root root p) =
++    Path.Homotopic.Quotient.mk γ
+   have hqmap₀ := graphCoverRealizationQuiverPath_map root q
+   have hqcast := graphRealizationQuiverPath_cast (W := V) hpstart hpend
+     ((graphCoverProjection root).symmetrify.mapPath q)
+@@ -1594,11 +1596,11 @@
+ theorem graphCombinatorialToTopological_surjective
+     (root : V) :
+     Function.Surjective (graphCombinatorialToTopological root) := by
+-  intro g
++  rintro ⟨g⟩
+   refine Quotient.inductionOn g ?_
+   intro γ
+   obtain ⟨p, hp⟩ := graphCombinatorialToTopological_surjective_of_path root γ
+-  refine ⟨graphBaseSymPathValue p, ?_⟩
++  refine ⟨.of (graphBaseSymPathValue (V := V) p), ?_⟩
+   simpa [graphCombinatorialToTopological, graphFreeGroupoidToTopological] using hp
+ 
+ theorem baseSymPathValue_cast_heq
+@@ -1614,7 +1616,9 @@
+ theorem graphCombinatorialToTopological_injective
+     (root : V) :
+     Function.Injective (graphCombinatorialToTopological root) := by
+-  intro g h heq
++  rintro ⟨g⟩ ⟨h⟩ heq
++  apply CategoryTheory.End.ext
++  replace heq := congrArg CategoryTheory.End.asHom heq
+   revert h
+   refine Quot.inductionOn g ?_
+   intro p h heq
+--- a/PresentationComplex/Bouquet.lean
++++ b/PresentationComplex/Bouquet.lean
+@@ -27,8 +27,8 @@
+ 
+ /-- The actual edge in the free groupoid, regarded as an endomorphism. -/
+ def edgeEnd {S : Type u} (s : S) : bouquetVertexGroup S :=
+-  (Quiver.FreeGroupoid.of (Vertex S)).map
+-    (show (default : Vertex S) ⟶ (default : Vertex S) from s)
++  .of ((Quiver.FreeGroupoid.of (Vertex S)).map
++    (show (default : Vertex S) ⟶ (default : Vertex S) from s))
+ 
+ /-- The label map into the one-object groupoid of the free group. -/
+ def labelPrefunctor (S : Type u) : Vertex S ⥤q CategoryTheory.SingleObj (FreeGroup S) where
+@@ -87,16 +87,17 @@
+     intro x y s
+     cases x
+     cases y
+-    change freeToVertexGroup S ((labelFunctor S).map
+-      ((Quiver.FreeGroupoid.of (Vertex S)).map s)) = edgeEnd s
++    change (freeToVertexGroup S ((labelFunctor S).map
++      ((Quiver.FreeGroupoid.of (Vertex S)).map s))).asHom = (edgeEnd s).asHom
+     rw [show (labelFunctor S).map ((Quiver.FreeGroupoid.of (Vertex S)).map s) =
+       FreeGroup.of s from vertexGroupToFree_edgeEnd s]
+-    exact freeToVertexGroup_of s
++    exact congrArg CategoryTheory.End.asHom (freeToVertexGroup_of s)
+   have hE : E = 𝟭 (Quiver.FreeGroupoid (Vertex S)) :=
+     (Quiver.FreeGroupoid.lift_unique (Quiver.FreeGroupoid.of (Vertex S)) E hrest).trans
+       (Quiver.FreeGroupoid.lift_unique (Quiver.FreeGroupoid.of (Vertex S))
+         (𝟭 _) rfl).symm
+-  have h := Prefunctor.congr_hom (congrArg Functor.toPrefunctor hE) g
++  have h := Prefunctor.congr_hom (congrArg Functor.toPrefunctor hE) g.asHom
++  apply CategoryTheory.End.ext
+   exact h
+ 
+ /-- The universe-correct one-vertex free groupoid is the free group on its edge labels. -/
+@@ -118,10 +119,11 @@
+ 
+ @[simp]
+ theorem freeGroupEquiv_of {S : Type u} (s : S) :
+-    freeGroupEquiv S (FreeGroup.of s) = Path.Homotopic.Quotient.mk (edgeLoop s) := by
++    freeGroupEquiv S (FreeGroup.of s) = FundamentalGroup.fromPath (Path.Homotopic.Quotient.mk (edgeLoop s)) := by
+   change FiniteGraphFreeGroup.graphCombinatorialToTopological (default : Vertex S)
+     (freeToVertexGroup S (FreeGroup.of s)) = _
+   rw [freeToVertexGroup_of]
++  apply CategoryTheory.End.ext
+   have h := Prefunctor.congr_hom
+     (FiniteGraphFreeGroup.graphFreeGroupoidToTopological_restrict (V := Vertex S))
+     (show (default : Vertex S) ⟶ (default : Vertex S) from s)
+@@ -129,7 +131,7 @@
+ 
+ @[simp]
+ theorem bouquetEquiv_edgeLoop {S : Type u} (s : S) :
+-    bouquetEquiv S (Path.Homotopic.Quotient.mk (edgeLoop s)) = FreeGroup.of s := by
++    bouquetEquiv S (FundamentalGroup.fromPath (Path.Homotopic.Quotient.mk (edgeLoop s))) = FreeGroup.of s := by
+   rw [← freeGroupEquiv_of]
+   exact (freeGroupEquiv S).symm_apply_apply _
+ 

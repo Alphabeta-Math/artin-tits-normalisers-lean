@@ -1,0 +1,2 @@
+import ResearchProofs.AffinePositiveRadical
+#print axioms AffinePositiveRadical

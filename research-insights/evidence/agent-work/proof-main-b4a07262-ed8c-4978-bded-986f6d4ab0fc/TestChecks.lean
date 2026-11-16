@@ -1,0 +1,11 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check Fintype.sum_equiv
+#check Equiv.mulRight
+#check IsLinearMap.mk'
+#check Finset.sum_bij
+#check Fintype.card_pos
+#check LinearMap.map_smul
+#check Convex.sum_mem

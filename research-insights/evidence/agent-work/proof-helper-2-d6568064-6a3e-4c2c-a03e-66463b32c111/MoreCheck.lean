@@ -1,0 +1,11 @@
+import Mathlib
+#check LinearMap.compr₂
+#check LinearMap.compLeft
+#check LinearMap.llcomp
+#check LinearMap.lcomp
+#check LinearMap.compRight
+#check Submodule.Quotient.mk_eq_zero
+#check cast_eq
+#check cast_apply
+#check Eq.mp
+#check Fin.eta

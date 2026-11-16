@@ -1,0 +1,28 @@
+{
+  "source_sha256": "2309c791c359b9f9a45fe778c002982a6d409fb3a53201c635d78d6b1944b8d4",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/AffinePositiveRadical.olean",
+      "ResearchProofs/AffinePositiveRadical.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/AffinePositiveRadical-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'AffinePositiveRadical' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

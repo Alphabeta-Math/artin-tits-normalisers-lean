@@ -1,0 +1,28 @@
+{
+  "source_sha256": "bcb9ad321e0b5c449734e7c7cada196c1a014fc0821c7048d6e13427e2a92ff9",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/NormalizedLogarithmicSingularCocycles.olean",
+      "ResearchProofs/NormalizedLogarithmicSingularCocycles.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/NormalizedLogarithmicSingularCocycles-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "ResearchProofs/NormalizedLogarithmicSingularCocycles.lean:31:4: warning: Variable name `boundaries` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _boundaries\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nResearchProofs/NormalizedLogarithmicSingularCocycles.lean:41:4: warning: Variable name `cup` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _cup\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'NormalizedLogarithmicSingularCocycles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

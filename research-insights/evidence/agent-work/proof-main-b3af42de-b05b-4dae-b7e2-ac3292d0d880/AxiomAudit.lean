@@ -1,0 +1,14 @@
+import NBCPairingMatrix
+import MeridianChains
+import CupEvaluation
+#print axioms MeridianChains.flag_vectors_and_radii
+#print axioms MeridianChains.dominating_radii
+#print axioms MeridianChains.complementTorus
+#print axioms MeridianChains.complementTorus_faces
+#print axioms MeridianChains.cube_cycle_one
+#print axioms ArrangementCupEvaluation.singular_word_pairing_independent
+#print axioms ArrangementCupEvaluation.normalized_permutation_evaluation
+#print axioms NormalMatroidBridge.vectorMatroid
+#print axioms NormalMatroidBridge.mem_closure
+#print axioms ArrangementBridge.noBroken
+#print axioms NBCPairingMatrix.determinant_one

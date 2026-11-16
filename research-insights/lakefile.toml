@@ -1,0 +1,14 @@
+name = "artin-research-insights"
+version = "0.1.0"
+defaultTargets = ["ResearchProofs"]
+
+[[require]]
+name = "artin-deligne"
+path = "../deligne"
+
+[[require]]
+name = "artin-theorems13-14"
+path = "../theorems13-14"
+
+[[lean_lib]]
+name = "ResearchProofs"

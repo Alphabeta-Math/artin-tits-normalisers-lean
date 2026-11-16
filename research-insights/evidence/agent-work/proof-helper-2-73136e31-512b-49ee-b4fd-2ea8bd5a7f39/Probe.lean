@@ -1,0 +1,26 @@
+import Mathlib
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+open CategoryTheory CategoryTheory.Limits
+#check Module.Finite.equiv
+#check LinearEquiv.finiteDimensional
+#check ModuleCat.isoToLinearEquiv
+#check LinearEquiv.toModuleIso
+#check ModuleCat.isoOfLinearEquiv
+#check ModuleCat.isZero_iff_subsingleton
+#check Finsupp.finrank_finsupp
+#check Module.finrank_finsupp
+#check HomologicalComplex.ExactAt.of_isZero
+#check HomologicalComplex.ExactAt.isZero_homology
+#check HomologicalComplex.sc
+#check HomologicalComplex.homologyMapIso
+#check CategoryTheory.Iso.isZero_iff
+#check CategoryTheory.Limits.IsZero.of_iso
+#check ChainComplex.of
+#check ModuleCat.ofHom
+#check Topology.RelCWComplex.FiniteType.finite_cell
+#check Topology.RelCWComplex.FiniteDimensional.eventually_isEmpty_cell
+#print HomologicalComplex.homology
+#print ShortComplex.moduleCatLeftHomologyData

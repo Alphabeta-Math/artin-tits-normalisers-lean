@@ -1,0 +1,10 @@
+import Mathlib
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+import ResearchProofs.FinitePlanarRoundMeridianBouquetComparison
+#check HomotopyGroup.equivOfHomotopyEquiv
+#check IsCoveringMap.homotopyGroupMulEquiv
+#check HomotopyGroup.subsingleton_of_contractibleSpace
+#check FinitePlanarRoundMeridianBouquetComparison

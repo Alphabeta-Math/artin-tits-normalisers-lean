@@ -1,0 +1,16 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check HomotopyGroup.equivOfHomotopyEquiv
+#check ContinuousMap.HomotopyEquiv.refl
+#check Homeomorph.subtype
+#check Homeomorph.setCongr
+#check Continuous.div
+#check Continuous.subtype_mk
+#check Complex.norm_real
+#check Complex.continuous_ofReal
+#check Complex.ofReal_ne_zero
+#check ContractibleSpace
+#check FundamentalGroup.map
+#check Path.map

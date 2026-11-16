@@ -1,0 +1,25 @@
+{
+  "status": "paused at user request",
+  "time_utc": "2026-11-15T06:11:27.040665+00:00",
+  "scope": "Theorems 1.3 and 1.4 and the four specified portal results; use existing repository proofs; do not push.",
+  "theorems_13_14": {
+    "proved": 22,
+    "items": 22,
+    "closeout_deferred": true
+  },
+  "research_insights": {
+    "proved": 15,
+    "translated": 65,
+    "items": 67,
+    "pending_proposals": [
+      "SingularOpenCoverCokernelDescent"
+    ],
+    "untranslated": [
+      "FiniteArrangementSignIncidenceOrderAction",
+      "FiniteArrangementChainExtensionGoodCoverGeometry"
+    ],
+    "closeout_deferred": true
+  },
+  "pause_detail": "Stopped during restart revalidation; no author or helper was active. Previously proved sources and saved worker evidence remain; restart revalidates from disk.",
+  "next_action": "Run the Lean workflow driver on this directory, supervise 30-minute helper/solo-main alerts and 40-minute main investigations, and hold Step 5 until all requested proof work is complete. Never push."
+}

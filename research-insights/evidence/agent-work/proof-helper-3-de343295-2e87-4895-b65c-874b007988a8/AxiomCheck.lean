@@ -1,0 +1,7 @@
+import CayleyWedge
+#print axioms PuncturedDiskCayley.reduced_closed_walk_empty
+#print axioms PuncturedDiskCayley.zero_higher
+#print axioms PuncturedDiskCayley.continuous_projection
+#print axioms PuncturedDiskCayley.projection_surjective
+#print axioms PuncturedDiskCayley.finite_neighbors
+#print axioms PuncturedDiskCayley.higher_from_geometric_inputs

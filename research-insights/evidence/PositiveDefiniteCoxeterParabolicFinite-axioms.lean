@@ -1,0 +1,2 @@
+import ResearchProofs.PositiveDefiniteCoxeterParabolicFinite
+#print axioms PositiveDefiniteCoxeterParabolicFinite

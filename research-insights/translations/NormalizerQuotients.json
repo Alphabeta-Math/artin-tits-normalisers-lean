@@ -1,0 +1,6 @@
+{
+  "type": "(I : Type) → (M : CoxeterMatrix I) → (J : Set I) → Prod Type (Prod Type (Subgroup (ArtinNormalisers.Artin.normalizerQuotient M J)))",
+  "value": "fun (I : Type) (M : CoxeterMatrix I) (J : Set I) => (ArtinNormalisers.Artin.coxeterNormalizerQuotient M J, ArtinNormalisers.Artin.normalizerQuotient M J, ArtinNormalisers.Artin.pureNormalizerImage M J)",
+  "source": "article",
+  "sourceReason": "The article defines these quotients in (1.2), PDF p.1, and the pure normalizer image in (1.7), PDF p.3, with standard generated parabolics in §2.3. Checked input.defectReport, https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects, via its local Markdown copy: no finding marks these definitions defective. The finding pdf-normaliser-surjectivity-proof concerns the proof of Lemma 2.8, not this definition. The reused declarations use the presentation-defined Coxeter and Artin groups, standard parabolics, setwise conjugation normalizers, and the quotient image of the pure subgroup intersection; no spherical hypothesis is imposed."
+}

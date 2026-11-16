@@ -1,0 +1,28 @@
+{
+  "source_sha256": "a328f6aad4d978e34b40d66b6656627cc295e469ad15a9b263d23576cdd502a0",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/SphericalNormalizerModels.olean",
+      "ResearchProofs/SphericalNormalizerModels.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/SphericalNormalizerModels-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'SphericalNormalizerModels' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

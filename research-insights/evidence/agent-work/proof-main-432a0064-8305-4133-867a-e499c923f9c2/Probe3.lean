@@ -1,0 +1,15 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check finsum_eq_sum_of_support_subset
+#check finsum_eq_sum_of_support_subset_of_finite
+#check finsum_eq_sum
+#check Finset.sum_subtype
+#check Topology.IsClosedEmbedding.of_continuous_injective
+#check Continuous.isClosedEmbedding
+#check Continuous.isEmbedding
+#check Continuous.isClosedEmbedding_of_compactSpace
+#check ContinuousOn.image_eq_preimage
+#check Finset.card_lt_card
+#check Finset.ssubset_iff_subset_ne

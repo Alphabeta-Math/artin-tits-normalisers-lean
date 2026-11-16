@@ -1,0 +1,6 @@
+{
+  "type": "∀ (K L : TopCat.{0}),\n  Topology.CWComplex (Set.univ : Set K) →\n  Topology.CWComplex (Set.univ : Set L) →\n  PathConnectedSpace K → PathConnectedSpace L →\n  ∀ (x : K) (f : ContinuousMap K L),\n    Function.Bijective (FundamentalGroup.map f x) →\n    (∀ n : Nat, 2 ≤ n →\n      Function.Bijective (HomotopyGroup.map (N := Fin n) f (Eq.refl (f x)))) →\n    ∃ e : ContinuousMap.HomotopyEquiv K L, ContinuousMap.HomotopyEquiv.toFun e = f",
+  "value": null,
+  "source": "portal",
+  "sourceReason": "ConnectedCWWhitehead has no original article statement (item.article is null). The selected endpoint explicitly directs the path-connected, single-basepoint specialization of Alphabeta Math, Whitehead theorem, Statement: https://alphabetamath.cc/item/thm-whitehead-theorem (Hatcher, §4.1, Theorem 4.5, p. 346). Checked the local copy of input.defectReport, https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects: it contains no finding about this result, so no statement correction applies. The classical endpoint retains actual CW structures on both entire spaces, both path-connectedness hypotheses, bijectivity at the selected basepoint in degree one and all degrees at least two, and a homotopy equivalence with forward map exactly f."
+}

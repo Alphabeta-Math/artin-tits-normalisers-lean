@@ -1,0 +1,22 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+open CategoryTheory Convexity Opposite
+#check Functor.ext
+#check Functor.hext
+#check ComposableArrows.ext
+#check Path.Homotopic.Quotient.mk
+#check Path.Homotopic.Quotient.mk_map
+#check Path.Homotopy.map
+#check Path.Homotopic.Quotient.eq
+#check SSet.hoFunctor
+#check SSet.nerveAdjunction
+#check SSet.fundamentalGroupoid
+#check TopCat.toSSetObjEquiv
+#check StdSimplex.weights_convexCombPair
+#check StdSimplex.isEmbedding_toFun_comp_weights
+#check StdSimplex.duple
+#check StdSimplex.map_duple
+#print CategoryTheory.ComposableArrows.ext
+#print CategoryTheory.Functor.ext

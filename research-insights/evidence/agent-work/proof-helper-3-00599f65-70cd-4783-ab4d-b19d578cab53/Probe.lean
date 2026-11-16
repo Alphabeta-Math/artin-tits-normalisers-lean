@@ -1,0 +1,21 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+set_option autoImplicit false
+open CategoryTheory
+#check TauCeti.Groupoid.singleObjEquivalence
+#check TauCeti.Groupoid.functorOfEndHom
+#check Functor.isEquivalence_of_iso
+#check Functor.IsEquivalence.of_iso
+#check SingleObj.mapHom
+#check SingleObj.equiv
+#check SingleObj.mapHom_injective
+#check SingleObj.mapHom_surjective
+#check Functor.FullyFaithful.ofFullyFaithful
+#check Functor.IsEquivalence.mk
+#check Functor.IsEquivalence.of_comp_left
+#check Functor.IsEquivalence.of_comp_right
+#check SSet.Homotopy
+#check SimplicialObject.Homotopy
+#check nerveFunctor

@@ -1,0 +1,15 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+import Mathlib.Analysis.Convex.Contractible
+#check Complex.norm_exp
+#check Complex.exp_two_pi_mul_I
+#check Complex.exp_mul_I
+#check IsOpen.exists_closedBall_subset
+#check Metric.isOpen_iff
+#check Metric.mem_nhds_iff
+#check Metric.closedBall_subset_ball
+#check Homeomorph.setCongr
+#check contractible_iff_id_nullhomotopic
+#print ContinuousMap.Homotopy

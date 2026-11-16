@@ -1,0 +1,19 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+set_option autoImplicit false
+#check TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor
+#check HomotopyGroup.mulEquivOfHomotopyEquiv
+#check HomotopyGroup.equivOfHomotopyEquiv
+#check ContinuousMap.HomotopyEquiv.pathConnectedSpace
+#check HomotopyGroup.pi1MulEquivFundamentalGroup
+#check Equiv.subsingleton
+#check Equiv.subsingleton_iff
+#check Function.Surjective.subsingleton
+#check ModuleCat.Iso.toLinearEquiv
+#check TopCat.Homotopy
+#check TopCat.ofHom_comp
+#check TopCat.ofHom_id
+#print TopCat.Homotopy
+#check ModuleCat.isoToLinearEquiv

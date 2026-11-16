@@ -1,0 +1,2 @@
+import ResearchProofs.ChamberPointStabilizers
+#print axioms ChamberPointStabilizers

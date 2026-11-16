@@ -1,0 +1,10 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check TauCeti.IsAspherical.exists_homotopyEquiv
+#check TauCeti.IsEilenbergMacLaneSpaceOne.nonempty_homotopyEquiv
+#check TauCeti.IsEilenbergMacLaneSpaceOne.nonempty_singularHomologyIsoGroupHomology
+#check ContinuousMap.IsWeakHomotopyEquivalence.homotopyEquiv
+#check TauCeti.cellularClassifyingSpaceHomotopyEquiv
+#check TauCeti.homotopicRel_singleton_of_mapOfEq_eq_of_cwComplex

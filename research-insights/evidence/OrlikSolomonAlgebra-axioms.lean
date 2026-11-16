@@ -1,0 +1,2 @@
+import ResearchProofs.OrlikSolomonAlgebra
+#print axioms OrlikSolomonAlgebra

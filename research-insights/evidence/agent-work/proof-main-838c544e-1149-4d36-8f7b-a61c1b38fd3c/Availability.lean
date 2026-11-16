@@ -1,0 +1,7 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check exists_homeomorph_image_interior_closure_frontier_eq_unitBall
+#check gaugeRescaleHomeomorph
+#check Continuous.isClosedEmbedding

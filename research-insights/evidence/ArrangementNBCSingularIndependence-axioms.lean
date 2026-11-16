@@ -1,0 +1,2 @@
+import ResearchProofs.ArrangementNBCSingularIndependence
+#print axioms ArrangementNBCSingularIndependence

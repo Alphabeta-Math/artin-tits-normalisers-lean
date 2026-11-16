@@ -1,0 +1,13 @@
+import Mathlib
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check ArtinNormalisers.Sequence4.kernelComparison
+#check ArtinNormalisers.Sequence4.kernelComparison_apply
+#check ArtinNormalisers.Sequence4.rawMonodromy_basepointTransport
+#check MulEquiv.op
+#check MulEquiv.opOp
+#check FundamentalGroup.fundamentalGroupMulEquivOfPath
+#print axioms ArtinNormalisers.Sequence4.rawMonodromy_basepointTransport
+#print axioms ArtinNormalisers.Sequence4.kernelComparison_apply

@@ -1,0 +1,7 @@
+import Mathlib
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+
+set_option maxHeartbeats 4000000

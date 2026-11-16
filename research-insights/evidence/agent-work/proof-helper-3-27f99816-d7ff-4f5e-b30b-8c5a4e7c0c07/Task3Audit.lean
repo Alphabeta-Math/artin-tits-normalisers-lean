@@ -1,0 +1,23 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+import RemainingGoals
+
+#print axioms RemainingGoals.dominatedLogarithm_proved
+#print axioms DominatedLogarithm.winding_lift
+#print axioms DominatedLogarithm.constant_lift
+#print axioms DominatedLogarithm.dominated_logarithm
+#print axioms DominatedLogarithm.dominant_constant
+#print axioms DominatedLogarithm.coordinate_lift
+#print axioms DominatedLogarithm.cube_edge
+#print axioms DominatedLogarithm.phase_cube_edge
+#print axioms DominatedLogarithm.phases_cube_edge
+#print axioms DominatedLogarithm.sum_phases_edge
+#print axioms DominatedLogarithm.torus_edge_lift
+#print axioms DominatedLogarithm.torus_edge_value
+#print axioms DominatedLogarithm.vectorTorus_form
+#print axioms DominatedLogarithm.vectorTorus_edge_lift
+#print axioms DominatedLogarithm.complementTorus_edge_lift
+#print axioms DominatedLogarithm.complementTorus_edge_value
+#print axioms DominatedLogarithm.complementTorus_cocycle_edge_value

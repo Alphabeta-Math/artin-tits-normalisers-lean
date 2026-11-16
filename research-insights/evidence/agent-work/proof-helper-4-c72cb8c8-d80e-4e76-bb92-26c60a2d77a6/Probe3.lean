@@ -1,0 +1,16 @@
+import Support
+#check Homeomorph.isOpen_preimage
+#check Homeomorph.isOpen_image
+#check Homeomorph.sigmaCongr
+#check Homeomorph.sigmaCongrLeft
+#check Homeomorph.sigmaCongrRight
+#check continuous_coinduced_rng
+#check continuous_coinduced_dom
+#check Homeomorph.sigmaMap
+#check Equiv.sigmaCongrRight
+#check continuous_subtype_mk
+#check isOpenMap_subtype_val
+#check TopologicalSpace.Opens.isOpen
+#check ContinuousLinearEquiv.contDiff
+#check ContinuousLinearEquiv.hasMFDerivAt
+#check HasMFDerivAt.mfderiv

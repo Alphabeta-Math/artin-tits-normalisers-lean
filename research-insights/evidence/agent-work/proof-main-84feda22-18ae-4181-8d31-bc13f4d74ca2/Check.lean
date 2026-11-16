@@ -1,0 +1,15 @@
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+#check HomotopyGroup.map
+#check HomotopyGroup.bijective_map_iff_bijective_mapOfEq
+#check FundamentalGroup.mapOfEq
+#check Function.bijective_of_subsingleton
+#check Equiv.ofBijective
+#check ContinuousMap.HomotopyEquiv
+#check ArtinNormalisers.Deligne5.theorem_1_8
+#check TauCeti.IsAspherical.exists_homotopyEquiv
+#check ContinuousMap.IsWeakHomotopyEquivalence.homotopyEquiv
+#check Topology.CWComplex
+#print axioms HomotopyGroup.bijective_map_iff_bijective_mapOfEq

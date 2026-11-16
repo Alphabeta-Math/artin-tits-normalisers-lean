@@ -1,0 +1,11 @@
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction
+import Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic
+import Mathlib.AlgebraicTopology.SingularSet
+#check SSet.hoFunctor
+#check CategoryTheory.nerveAdjunction
+#check SSet.FundamentalGroupoid
+#check SSet.FundamentalGroupoid.desc
+#check SSet.mapFundamentalGroupoid
+#check TopCat.toSSetObjEquiv
+#check FundamentalGroupoid

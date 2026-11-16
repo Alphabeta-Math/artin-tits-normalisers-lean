@@ -1,0 +1,28 @@
+{
+  "source_sha256": "1b546ae8d1f9f27f749033965c9042ca692eda03a46c59861777d190895b3806",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/NormalizerQuotients.olean",
+      "ResearchProofs/NormalizerQuotients.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/NormalizerQuotients-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'NormalizerQuotients' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

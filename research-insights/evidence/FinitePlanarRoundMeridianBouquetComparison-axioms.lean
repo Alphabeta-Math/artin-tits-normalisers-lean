@@ -1,0 +1,2 @@
+import ResearchProofs.FinitePlanarRoundMeridianBouquetComparison
+#print axioms FinitePlanarRoundMeridianBouquetComparison

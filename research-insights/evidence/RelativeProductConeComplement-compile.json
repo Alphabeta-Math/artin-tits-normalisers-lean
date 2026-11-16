@@ -1,0 +1,28 @@
+{
+  "source_sha256": "389af9e5fb6bdd647511f51612900018dc3713e96a84fd28a527d9980b54ff56",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/RelativeProductConeComplement.olean",
+      "ResearchProofs/RelativeProductConeComplement.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/RelativeProductConeComplement-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "ResearchProofs/RelativeProductConeComplement.lean:85:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'RelativeProductConeComplement' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

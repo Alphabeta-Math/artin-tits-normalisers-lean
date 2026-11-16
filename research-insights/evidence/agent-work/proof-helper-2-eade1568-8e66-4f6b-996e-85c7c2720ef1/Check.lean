@@ -1,0 +1,15 @@
+import MeridianChains
+#check Finsupp.mapDomain_of_notMem_range
+#check Equiv.Perm.symm_mul
+#check Equiv.mulRight
+#check Fin.succAbove_last
+#check Fin.succAbove_zero
+#check Fin.last_succAbove
+#check Fin.zero_succAbove
+#check Equiv.apply_eq_iff_eq_symm_apply
+#check Equiv.symm_apply_eq
+#check Units.val_pow_eq_pow_val
+#check Units.val_pow
+#check Finset.sum_add_distrib
+#check Equiv.swap_mul_self
+#check Equiv.swap_mul_self

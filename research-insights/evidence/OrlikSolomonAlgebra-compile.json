@@ -1,0 +1,28 @@
+{
+  "source_sha256": "65f08a2373dc7c992c0fb91133407ace838d05a2ab61b2deabf5d16230240c3e",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/OrlikSolomonAlgebra.olean",
+      "ResearchProofs/OrlikSolomonAlgebra.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/OrlikSolomonAlgebra-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'OrlikSolomonAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

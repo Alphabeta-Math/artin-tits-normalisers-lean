@@ -1,0 +1,28 @@
+{
+  "source_sha256": "edd51aa0f4f3edb2e95d93b4c336d97375a6dc5e09ba01a1cf3a6d339fa071e1",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/PositiveDefiniteCoxeterParabolicFinite.olean",
+      "ResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/PositiveDefiniteCoxeterParabolicFinite-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "ResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean:22:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean:41:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean:42:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean:43:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean:127:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nResearchProofs/PositiveDefiniteCoxeterParabolicFinite.lean:159:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'PositiveDefiniteCoxeterParabolicFinite' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

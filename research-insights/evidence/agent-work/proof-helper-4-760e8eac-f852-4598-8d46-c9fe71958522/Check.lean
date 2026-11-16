@@ -1,0 +1,14 @@
+import Endpoint
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
+#check Path.Homotopic.transAssoc
+#check Path.Homotopic.transSymm
+#check Path.Homotopic.symmTrans
+#check Path.Homotopic.transRefl
+#check Path.Homotopic.reflTrans
+#check Path.map_cast
+#check Path.map_id
+#check Path.cast
+#check Path.cast_cast
+#check Path.Homotopic.cancel_right
+#check Path.Homotopic.trans_cancel_right
+#check Path.Homotopic.trans_symm

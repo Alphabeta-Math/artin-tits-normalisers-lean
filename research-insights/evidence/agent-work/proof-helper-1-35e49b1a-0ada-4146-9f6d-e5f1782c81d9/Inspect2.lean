@@ -1,0 +1,17 @@
+import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
+import Mathlib.LinearAlgebra.Finsupp.VectorSpace
+import Mathlib.Analysis.Complex.Basic
+#check List.get_of_mem
+#check List.toFinset_card_of_nodup
+#check List.length_toFinset
+#check Finset.erase_eq_empty_iff
+#check Finset.card_erase_of_mem
+#check Finset.card_le_one
+#check Finset.card_eq_one
+#check Finset.Nonempty.card_pos
+#check Finset.Nonempty.not_subset_empty
+#check Finset.subset_singleton_iff
+#check List.length_eq_zero_iff
+#check Finset.orderIsoOfFin
+#check Finset.card_lt_card
+#check Finset.ssubset_iff_subset_ne

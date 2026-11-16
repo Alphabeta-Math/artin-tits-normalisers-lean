@@ -1,0 +1,19 @@
+import Mathlib
+import ArtinDeligne
+import Proofs.UniversalBrinkHowlettCover
+import Proofs.AtomicMatsumoto
+import Proofs.StandardGeodesicCorrespondence
+open CategoryTheory CategoryTheory.Limits
+#check ShortComplex.Exact.fIsKernel
+#check ShortComplex.Exact.gIsCokernel
+#check ComplexShape.prev_down
+#check ComplexShape.next_down
+#check ComplexShape.prev_down_nat
+#check ComplexShape.next_down_nat
+#check ModuleCat.mono_iff_injective
+#check ModuleCat.epi_iff_surjective
+#check LinearMap.range_le_ker_iff
+#check ShortComplex.LeftHomologyData.homologyIso
+#print ComplexShape.down
+#print ComplexShape.prev
+#print ComplexShape.next

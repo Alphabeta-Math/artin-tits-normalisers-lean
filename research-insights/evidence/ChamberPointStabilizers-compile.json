@@ -1,0 +1,28 @@
+{
+  "source_sha256": "d4a191b32d8d9f38f129ece61f16b0bfefb9856a7be18536ef1effaaf387544c",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/ChamberPointStabilizers.olean",
+      "ResearchProofs/ChamberPointStabilizers.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/ChamberPointStabilizers-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'ChamberPointStabilizers' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

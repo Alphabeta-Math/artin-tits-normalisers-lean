@@ -1,0 +1,28 @@
+{
+  "source_sha256": "b0bb09a924df91c06033d0ecf0493aff2abc0ac8e358495f3d887bd48959b555",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/CoveringAndProductHomotopyInterfaces.olean",
+      "ResearchProofs/CoveringAndProductHomotopyInterfaces.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/CoveringAndProductHomotopyInterfaces-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'CoveringAndProductHomotopyInterfaces' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

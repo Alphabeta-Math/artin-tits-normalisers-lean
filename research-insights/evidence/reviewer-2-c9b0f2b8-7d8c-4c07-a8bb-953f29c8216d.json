@@ -1,0 +1,1551 @@
+{
+  "role": "reviewer-2",
+  "context": {
+    "input": {
+      "title": "Artin–Tits normalisers: new research results",
+      "request": "Formalize all concrete new results, including all asserted conclusions and proved partial results, on the Alphabeta Math open-questions-and-potential-solutions page: https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions. The complete local page is /home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions.md. Read every entry and enumerate all mathematically stated new results, including the two research insights, the proved geometric subresults within Research question 01, and the stated partial product-family solution to Conjecture 1.10. Include complete hypotheses, all explicit consequences and examples as appropriate; do not reduce scope or omit nontrivial components. Separate unresolved questions and strategies from proved claims: the general relative conjecture and unresolved affine normaliser assertion are not logical suppliers and must not be assumed or described as proved. Treat the report as the original statement for new results; cite direct report URL and precise section/entry names. For a result not stated in the article set item.article to null; never invent original-article theorem numbers, statements, or pages. Use the article only for exact contextual attribution when actually applicable. Use the original frozen v3 arXiv article https://arxiv.org/pdf/2509.21915 and its local PDF/text /home/lazyinspirit/Projects/workflow-engines/.research-workflow/artin-tits-normalisers-2509-21915-20261113/article.pdf and article.txt. Study the entire relevant Alphabeta dependency graph rooted at /home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/ and /home/lazyinspirit/Projects/prestige-math-library/items/, then identify up to 20 important prerequisites. Existing repo /home/lazyinspirit/Projects/artin-tits-normalisers-lean at source commit 8668c70d25e6c5d63c313bac756052f9c83ee7f0 already proves Theorem 1.8; import ArtinDeligne and reuse its actual declarations and all available prerequisites with exact scope and provenance. Search mathlib and other GitHub Lean proofs and keep full external proof provenance. Avoid assuming an open conjecture or external mathematical theorem as a fresh axiom; compile and check all proof dependencies. Do not review proof steps; translation reviewers inspect endpoints only. If an original article statement is defective according to https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects use the corrected portal statement. Follow the user-directed finite-rank geometric convention; do not conflate finite rank with finite Coxeter group. This proof phase must finish before either related run proceeds to Step 5. Do not push or publish; leave all work and commits local. Main proof agents and helpers must not review translations. Planning correction from the user’s explicit minimality and endpoint-only review requirements: the preceding investigation at /home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/overexpanded-prerequisite-plan.json chose 39 main items by turning numbered argument steps, classical inputs and intermediate facts into separately reviewed main results. This is overexpanded. Reuse its source investigation and preserve every requested mathematical conclusion, but select main results by the actual page-level stated result endpoints: Research insight 01 (all cohomology, Betti and D4 conclusions together); Research insight 02 (all splitting, polynomial, Euler and boundary conclusions together); the explicitly proved geometric subresults in Research question 01 (combine all stated partial conclusions and concrete examples, without assuming the unresolved Artin normaliser claim); and the proved partial product-family solution in Potential solution 01 (all claimed classes and examples together). If the page itself contains another distinct stated new-result endpoint, include it with precise evidence. Group conjunctions and examples in their originating endpoint, not as individual proof-step main items. Identify at most 20 genuinely important prerequisites across all results. Ordinary proof-step lemmas belong inside Lean proofs, not in the reviewed endpoint inventory. Honor exact statement scopes and do not omit claims merely to reduce item count. User direction: the four new results should use prerequisites already formally proved in this repository. Inspect and fully reuse applicable existing declarations from /home/lazyinspirit/Projects/artin-tits-normalisers-lean/, including the verified ArtinDeligne Theorem 1.8 library and theorems13-14/Proofs/ and evidence/ from the just-completed theorem run. The new package explicitly imports ArtinDeligne, Proofs.UniversalBrinkHowlettCover, Proofs.AtomicMatsumoto, and Proofs.StandardGeodesicCorrespondence. Read their actual types and hypotheses. Do not reinvent a proved prerequisite or treat narrower finite-rank or spherical results as arbitrary-type results; cite exact source and revision, and identify genuinely missing inputs. A partial graph audit from the interrupted previous planner is at /home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/interrupted-graph-audit.json; the earlier complete source investigation remains in evidence/overexpanded-prerequisite-plan.json.",
+      "article": "https://arxiv.org/pdf/2509.21915",
+      "portal": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions",
+      "directory": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights",
+      "github": "lazyinspirit/artin-tits-normalisers-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+      "imports": [
+        "ArtinDeligne",
+        "Proofs.UniversalBrinkHowlettCover",
+        "Proofs.AtomicMatsumoto",
+        "Proofs.StandardGeodesicCorrespondence"
+      ],
+      "existing": true,
+      "defectReport": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects",
+      "deferCloseout": true,
+      "moduleRoot": "ResearchProofs"
+    },
+    "item": {
+      "id": "OrlikSolomonAlgebra",
+      "title": "Rational Orlik–Solomon algebra and normalizer action",
+      "kind": "definition",
+      "main": false,
+      "article": null,
+      "portal": {
+        "statement": "For a finite central arrangement A of distinct proper hyperplanes in a finite-dimensional real vector space, let OS_Q(A)=Λ_Q(e_H:H∈A)/I, where I is generated by exterior boundaries ∂(e_H1⋯e_Hp) for dependent selections, dependence meaning codim(⋂H_i)<p. A linear arrangement automorphism g acts by e_H↦e_{gH}. For a group G of such automorphisms, OS_Q(A)^G denotes the fixed graded subalgebra.",
+        "locator": "Research insight 01 · Normalizer cohomology from the restricted intersection lattice, Immediate dependencies D-os-definition and Insight",
+        "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+      },
+      "deps": [],
+      "external": []
+    },
+    "translation": {
+      "type": "(V : Type _) → [AddCommGroup V] → [Module Real V] →\n  [FiniteDimensional Real V] →\n  (A : Set (Submodule Real V)) → [Finite A] →\n  (∀ H : A, Module.finrank Real (V ⧸ H.val) = 1) →\n  (G : Type _) → [Group G] →\n  (ρ : G →* (V ≃ₗ[Real] V)) →\n  (∀ (g : G) (H : A), Submodule.map (ρ g).toLinearMap H.val ∈ A) →\n  (B : Type _) → [Ring B] → [Algebra Rat B] →\n  (ExteriorAlgebra Rat (A →₀ Rat) →ₐ[Rat] B) →\n  (Nat → Submodule Rat B) →\n  (G →* (B ≃ₐ[Rat] B)) →\n  Subalgebra Rat B → Prop",
+      "value": "fun V _ _ _ A _ _ G _ ρ hρ B _ _ q degree action fixed =>\n  let M := A →₀ Rat\n  let E := ExteriorAlgebra Rat M\n  let e : A → E := fun H => ExteriorAlgebra.ι Rat (Finsupp.single H (1 : Rat))\n  let boundary : List A → E := fun hs =>\n    Finset.sum (Finset.univ : Finset (Fin hs.length)) (fun i =>\n      ((-1 : Rat) ^ i.val) • List.prod (List.map e (List.eraseIdx hs i.val)))\n  let dependent : List A → Prop := fun hs =>\n    Module.finrank Real\n      (V ⧸ (iInf (fun i : Fin hs.length => (List.get hs i).val))) < hs.length\n  let I : TwoSidedIdeal E := TwoSidedIdeal.span\n    {x : E | ∃ hs : List A, dependent hs ∧ boundary hs = x}\n  Function.Surjective q ∧\n  TwoSidedIdeal.ker q = I ∧\n  (∀ n : Nat,\n    degree n = Submodule.map q.toLinearMap (ExteriorAlgebra.exteriorPower Rat n M)) ∧\n  Nonempty (GradedAlgebra degree) ∧\n  (∀ (g : G) (H : A),\n    action g (q (e H)) = q (e ⟨Submodule.map (ρ g).toLinearMap H.val, hρ g H⟩)) ∧\n  (∀ (g : G) (n : Nat) (x : B), x ∈ degree n → action g x ∈ degree n) ∧\n  (∀ x : B, x ∈ fixed ↔ ∀ g : G, action g x = x) ∧\n  Nonempty (GradedAlgebra (fun n : Nat => Submodule.comap fixed.val.toLinearMap (degree n)))",
+      "source": "portal",
+      "sourceReason": "The selected item OrlikSolomonAlgebra has item.article = null: no original frozen-v3 article endpoint is supplied. The user explicitly directs the portal for results absent from the article. Source: https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions, Research insight 01, immediate dependency D-os-definition and the stated normalizer action/fixed-algebra convention. Checked input.defectReport at https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects using its complete local report: none of its ten findings concerns this definition, so no statement correction is invoked. The definition is expressed as a presentation predicate on a rational graded algebra B, its surjective generator map q, grading, automorphism action and fixed graded subalgebra: the kernel is exactly the two-sided ideal generated by all alternating exterior boundaries with intersection codimension smaller than the selection length. Thus it specifies the quotient up to its canonical presentation isomorphism, including its induced grading and action."
+    },
+    "plan": {
+      "items": [
+        {
+          "id": "NormalizerQuotients",
+          "title": "Presentation groups, parabolics and normalizer quotients",
+          "kind": "definition",
+          "main": false,
+          "article": {
+            "statement": "N(W,J)=Norm_W(W_J)/W_J, N(A,J)=Norm_A(A_J)/A_J, and N(P,J) is the image of P∩Norm_A(A_J) in N(A,J).",
+            "locator": "Equations (1.2), PDF p.1, and (1.7), PDF p.3; standard parabolics in §2.3, PDF p.5",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "Work in ZFC. Let S be finite, m a Coxeter matrix, W its Coxeter presentation, A its Artin braid presentation, π:A→W the standard generator map, and P=ker π. For J⊆S use the standard generated subgroups W_J,A_J. Put N(W,J)=Norm_W(W_J)/W_J, N(A,J)=Norm_A(A_J)/A_J, and N(P,J)=image(P∩Norm_A(A_J)→N(A,J)). Normalizers mean setwise conjugation stabilizers. A finite Coxeter product is a finite partition of S with all cross-factor labels 2. Finite rank means finite S and does not mean finite W.",
+            "locator": "Definition; report Potential solution 01, Immediate dependencies D-data",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/item-def-normaliser-quotients-artin-tits-normalisers"
+          },
+          "deps": [],
+          "external": [
+            "ExistingNormalizerQuotient",
+            "ExistingPureNormalizerImage",
+            "MathlibCoxeterMatrix"
+          ]
+        },
+        {
+          "id": "RelativeProductConeComplement",
+          "title": "Canonical finite-rank geometry and the product-cone complement",
+          "kind": "definition",
+          "main": false,
+          "article": {
+            "statement": "E_J=Θ_J is given by vanishing on the J simple roots. The relative arrangement has distinct proper restrictions, and X_J^C=(Cone(J)°×Cone(J)°)\\⋃(H×H), with interiors relative to Θ_J. When W is finite this is the complement of the complexified restricted hyperplanes in Θ_J⊗C.",
+            "locator": "§2.2 and (2.2), PDF pp.4–5; §3.1, (3.1)–(3.3), PDF p.7; (3.26) and spherical specialization, PDF p.13",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "For finite S use V=⊕_{s∈S}Rα_s, B(α_s,α_s)=1, B(α_s,α_t)=−cos(π/m_st), with −1 at ∞; s(v)=v−2B(v,α_s)α_s and contragredient dual action. Let Φ={wα_s}, U=⋃_{w∈W}w C̄, C̄={f:f(α_s)≥0}, E_J={f:f(α_j)=0 for j∈J}, I_J=int_{E_J}(U∩E_J). Let H^J be the SET of distinct proper root-hyperplane restrictions to E_J. Define X_J=(I_J×I_J)\\⋃_{H∈H^J}(H×H) with the inherited topology, or z=x+iy with x,y∈I_J. For finite W, I_J=E_J and this is the usual full complexified central-arrangement complement. N(W,J) acts diagonally via the induced dual action. Outside spherical type the cone conditions must be retained.",
+            "locator": "Definition; see also def-relative-cone-artin-tits-normalisers, Definition; report Research question 01, relative-model-definitions, and Potential solution 01, D-geometry",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/item-def-relative-complement-artin-tits-normalisers"
+          },
+          "deps": [
+            "NormalizerQuotients"
+          ],
+          "external": [
+            "ExistingRelativeSubspace",
+            "ExistingRestrictedArrangement",
+            "ExistingSphericalComplement",
+            "ExistingRelativeCone",
+            "ExistingParabolicFixedSubspace"
+          ]
+        },
+        {
+          "id": "AlgebraicNormalizerExactSequence",
+          "title": "The actual algebraic normalizer exact sequence in arbitrary type",
+          "kind": "theorem",
+          "main": false,
+          "article": {
+            "statement": "π induces N(A,J)→N(W,J) and 1→N(P,J)→N(A,J)→N(W,J)→1 is exact.",
+            "locator": "Lemma 2.8 and (2.9), PDF p.6; use the corrected portal supplier for the omitted surjectivity justification",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "Let $(W,S)$ be a finite-rank Coxeter system, $A$ its Artin–Tits group, $\\pi:A\\to W$ the standard projection and $P=\\ker\\pi$. For a subset $J\\subseteq S$, let $W_J$ and $A_J$ be the standard parabolic subgroups. Write $N(W,J)=\\operatorname{Norm}_W(W_J)/W_J$, $N(A,J)=\\operatorname{Norm}_A(A_J)/A_J$, and let $N(P,J)$ be the image of $P\\cap\\operatorname{Norm}_A(A_J)$ in $N(A,J)$. Then $\\pi$ induces $\\overline\\pi:N(A,J)\\to N(W,J)$ and the sequence $1\\to N(P,J)\\to N(A,J)\\xrightarrow{\\overline\\pi}N(W,J)\\to1$ is exact. Here exactness means that the inclusion $N(P,J)\\hookrightarrow N(A,J)$ is injective, its image equals $\\ker\\overline\\pi$, and $\\overline\\pi$ is surjective.",
+            "locator": "Statement, including terminal surjectivity; corrected supplier fills the omitted lift argument",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/item-lem-normaliser-exact-artin-tits-normalisers"
+          },
+          "deps": [
+            "NormalizerQuotients"
+          ],
+          "external": [
+            "ExistingAlgebraicExactSequence"
+          ]
+        },
+        {
+          "id": "SphericalNormalizerModels",
+          "title": "Reuse the complete spherical Theorem 1.8",
+          "kind": "theorem",
+          "main": false,
+          "article": {
+            "statement": "Assume W is a finite Coxeter group and x∈X_J^C. The algebraic and covering short exact sequences are isomorphic, giving N(P,J)≅π₁(X_J^C,x), N(A,J)≅π₁(X_J^C/N(W,J),x̄), and both indicated K(π,1) conclusions.",
+            "locator": "Theorem 1.8 and (1.5)–(1.7), PDF p.3; Theorem 6.7 and (6.8), PDF p.26; Corollary 6.14, PDF p.27",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "Assume the Axiom of Choice. Let $(W,S)$ be a finite-rank spherical Coxeter system, meaning that $S$ is finite and $W$ is finite, and let $J\\subseteq S$. Let $A$ be the associated Artin–Tits group, $\\pi:A\\to W$ its standard projection, and $P=\\ker\\pi$. For $G=W,A$, let $G_J$ be the subgroup generated by the standard generators indexed by $J$, and define $N(G,J)=\\operatorname{Norm}_G(G_J)/G_J$, where $\\operatorname{Norm}_G(G_J)=\\{g\\in G:gG_Jg^{-1}=G_J\\}$. Let $N(P,J)$ be the image of $P\\cap\\operatorname{Norm}_A(A_J)$ in $N(A,J)$.\n\nLet $\\Theta_J$ be the subspace of the real dual reflection representation on which the simple roots indexed by $J$ vanish, and let $\\mathcal H^J$ consist of the distinct hyperplanes obtained by restricting to $\\Theta_J$ those root hyperplanes that do not contain it. In spherical type, the relative complexified complement is $X=\\mathcal X_J^{\\mathbb C}=(\\Theta_J\\otimes_{\\mathbb R}\\mathbb C)\\setminus\\bigcup_{H\\in\\mathcal H^J}(H\\otimes_{\\mathbb R}\\mathbb C)$, with its subspace topology. The action of $N(W,J)$ on $X$ is the complex-linear extension of $(nW_J)\\cdot f=nf$, where $(nf)(v)=f(n^{-1}v)$ for $f\\in\\Theta_J$, $v$ in the real root space and $n\\in\\operatorname{Norm}_W(W_J)$. It is independent of the representative and preserves $X$. For $x\\in X$, let $\\bar x$ be its image in $X/N(W,J)$ under this action.\n\nThe algebraic exact sequence $1\\to N(P,J)\\to N(A,J)\\to N(W,J)\\to1$ is isomorphic to the covering exact sequence $1\\to\\pi_1(X,x)\\to\\pi_1(X/N(W,J),\\bar x)\\to N(W,J)\\to1$, with the identity on $N(W,J)$. In particular, $N(P,J)\\cong\\pi_1(X,x)$ and $N(A,J)\\cong\\pi_1(X/N(W,J),\\bar x)$. Moreover, $X$ is a $K(N(P,J),1)$ and $X/N(W,J)$ is a $K(N(A,J),1)$: here $K(G,1)$ means a path-connected space whose fundamental group is isomorphic to $G$ and whose homotopy groups in all degrees at least two vanish. Fundamental groups use first-path-first multiplication.",
+            "locator": "Statement; all basepoints and the complete extension comparison",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/item-thm-main-kpi-summary-artin-tits-normalisers"
+          },
+          "deps": [
+            "NormalizerQuotients",
+            "RelativeProductConeComplement",
+            "AlgebraicNormalizerExactSequence"
+          ],
+          "external": [
+            "ExistingSphericalTheorem",
+            "ExistingAllBasepoints",
+            "ExistingSphericalDiagrams",
+            "TauCetiAsphericity",
+            "TauCetiKpiOne",
+            "MathlibFundamentalGroup",
+            "MathlibHomotopyGroup"
+          ]
+        },
+        {
+          "id": "SphericalFiniteEquivariantSalvettiModels",
+          "title": "Finite equivariant Salvetti models and quotient comparison",
+          "kind": "theorem",
+          "main": false,
+          "article": {
+            "statement": "In the spherical setting X_J^C has a finite Salvetti classifying model for N(P,J), compatible with the N(W,J)-action; its quotient gives a finite classifying model for N(A,J).",
+            "locator": "Remark 6.15, PDF p.27; the unrestricted finiteness assertion of Remark 3.27, PDF p.13, is not used",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "Assume the Axiom of Choice. Let $(W,S)$ be a finite-rank spherical Coxeter system and $J\\subseteq S$. Let $A$ be its Artin–Tits group, $P$ its pure subgroup, and $N(P,J),N(A,J)$ and $G=N(W,J)$ the normaliser quotients, with $N(P,J)$ the image of $P\\cap\\operatorname{Norm}_A(A_J)$ in $N(A,J)$. Put $E=\\Theta_J$, let $\\mathcal H^J$ be the relative hyperplane arrangement, and put $X=\\mathcal X_J^{\\mathbb C}$.\n\nChoose the finite Salvetti CW model $K=\\operatorname{Sal}(E,\\mathcal H^J)$ to be the weak geometric realization of the order complex of the incident-facet/chamber poset. It admits a $G$-equivariant homotopy equivalence $f:K\\to X$. The induced map $\\bar f:K/G\\to X/G$ is a homotopy equivalence and its source is a finite CW complex. Here equivariance means $f(gk)=g f(k)$; the homotopy equivalences are ordinary homotopy equivalences and orbit spaces have the quotient topology. Consequently $K$ and $K/G$ are finite classifying-space models for $N(P,J)$ and $N(A,J)$ respectively. A finite CW complex has finitely many cells, and a $K(H,1)$ is a nonempty path-connected space with fundamental group isomorphic to $H$ and trivial homotopy groups in degrees at least two.",
+            "locator": "Statement; finite incident-facet/chamber order complex and its quotient",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/item-rem-finite-classifying-complexes-artin-tits-normalisers"
+          },
+          "deps": [
+            "RelativeProductConeComplement",
+            "SphericalNormalizerModels"
+          ],
+          "external": []
+        },
+        {
+          "id": "OrlikSolomonAlgebra",
+          "title": "Rational Orlik–Solomon algebra and normalizer action",
+          "kind": "definition",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "For a finite central arrangement A of distinct proper hyperplanes in a finite-dimensional real vector space, let OS_Q(A)=Λ_Q(e_H:H∈A)/I, where I is generated by exterior boundaries ∂(e_H1⋯e_Hp) for dependent selections, dependence meaning codim(⋂H_i)<p. A linear arrangement automorphism g acts by e_H↦e_{gH}. For a group G of such automorphisms, OS_Q(A)^G denotes the fixed graded subalgebra.",
+            "locator": "Research insight 01 · Normalizer cohomology from the restricted intersection lattice, Immediate dependencies D-os-definition and Insight",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "ComplexOrlikSolomonComparison",
+          "title": "Finite-arrangement complex logarithmic cohomology comparison",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "For a finite complex central hyperplane arrangement A with complement M, the logarithmic map OS_C(A)→H*(M;C), e_H↦[dα_H/(2πi α_H)] for ker α_H=H, is a graded-algebra isomorphism. For a linear arrangement automorphism use the left cohomological action g·u=(g⁻¹)*u; then g sends the generator for H to that for gH. This is the classical complex comparison; rational descent is a separate requested result.",
+            "locator": "Research insight 01, Immediate dependencies D-os-comparison; Orlik–Solomon §5, Theorem 5.2, printed p.185, and Corollary 5.7, p.186",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "OrlikSolomonAlgebra"
+          ],
+          "external": []
+        },
+        {
+          "id": "ArrangementLatticeCharacter",
+          "title": "Fixed-lattice cohomological trace formula",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "For a finite central complex arrangement A, let M be its complement, L its reverse-inclusion intersection lattice and g a linear arrangement automorphism. The character formula is Σ_k tr(g|H^k(M;C))t^k = Σ_{X∈L^g} μ_{L^g}(0̂,X)(−t)^{r_L(X)}. Möbius values are computed in the fixed poset L^g, and ranks in the full lattice L. For g=1 it gives the usual Poincaré polynomial. The rational specialization in insight 01 requires its rational equivariant comparison; it is not assumed as an additional input.",
+            "locator": "Research insight 01, Immediate dependencies D-lattice-character; Orlik–Solomon Theorem 4.8 and Remark 4.9, printed p.182; Corollary 5.7, p.186",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "OrlikSolomonAlgebra",
+            "ComplexOrlikSolomonComparison"
+          ],
+          "external": []
+        },
+        {
+          "id": "ClassifyingSpaceRationalCohomology",
+          "title": "Multiplicative group/classifying-space cohomology and scalar extension",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "For a group Λ and an actual classifying CW model BΛ, group cohomology with trivial Q coefficients is naturally its singular cohomology as a graded rational algebra, with the matching cup-product diagonal. On a finite CW homotopy model rational cohomology is finite-dimensional and bounded, and extension Q→C commutes with cohomology. For C* choose the rational winding class evaluating to 1 on a positive circle; its complex image is dz/(2πiz). These hypotheses are needed to use the complex arrangement comparison rationally.",
+            "locator": "Research insight 01, Immediate dependencies D-group-cohomology, D-cohomology-basics and D-circle-generator",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "FiniteHomologyEulerInterfaces",
+          "title": "Finite-model homology, Mayer–Vietoris and ordinary Euler characteristic",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Singular homology with Q coefficients is functorial and homotopy invariant. A finite CW model gives finite-dimensional homology zero above a finite degree. For an open cover by A and B, Mayer–Vietoris uses the inclusion map (i_*,-j_*) from their intersection. For a finite CW complex χ is the alternating cell count and alternating rational Betti sum, invariant under homotopy. For a group admitting a finite K(Λ,1), χ(Λ) means this ordinary Euler characteristic. These statements do not imply finite CW type merely from local finiteness or from being a retract.",
+            "locator": "Research insight 02 · Vanishing Euler characteristic outside the zero-dimensional case, Immediate dependencies homology-functoriality-and-finiteness, mayer-vietoris, euler-characteristic and betti-polynomial-convention",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "AffinePositiveRadical",
+          "title": "Positive radical and spherical proper affine parabolics",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let S be finite, M a Coxeter matrix, Γ its connected diagram, and B its canonical real symmetric Coxeter form with diagonal 1 and nonpositive off-diagonal entries. Assume B is positive semidefinite and has nonzero radical. Then rad(B)=Rδ for a vector δ whose simple-root coefficients are all strictly positive; in particular the corank is one. Every proper principal submatrix is positive definite and every proper standard parabolic W_T is finite, including T=∅. These are clauses (1)–(2) used by the report; the separate diagram-domination clause is not needed for the four endpoints.",
+            "locator": "Statement (1)–(2), with its raw connected positive-semidefinite singular hypotheses; Research question 01, immediate dependency of the same name",
+            "url": "https://alphabetamath.cc/item/lem-cg-positive-radical-and-affine-gram-exclusions"
+          },
+          "deps": [
+            "RelativeProductConeComplement"
+          ],
+          "external": []
+        },
+        {
+          "id": "AffineSliceRealization",
+          "title": "Canonical affine slice realization and alcove tiling",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let S be finite and Γ the connected diagram of a canonical Coxeter form B that is positive semidefinite of corank one. Let δ=Σδ_sα_s span rad(B) with all δ_s>0, and let W act contragrediently on the affine slice Eδ={f∈V*:f(δ)=1}. This is a faithful Euclidean simplex reflection realization, matching the standard affine type. The closed fundamental alcove is the simplex cut out by f(α_s)≥0; its W-translates tile Eδ with disjoint alcove interiors. The supplied source also identifies the matching affine Weyl realization. The tiling and canonical realization comparison are the clauses used here, not an Artin-normaliser conclusion.",
+            "locator": "Statement (2)–(3), with the connected affine hypotheses of (1); report Research question 01, immediate dependency of the same name",
+            "url": "https://alphabetamath.cc/item/thm-cg-affine-gram-classification-and-euclidean-realization"
+          },
+          "deps": [
+            "AffinePositiveRadical"
+          ],
+          "external": []
+        },
+        {
+          "id": "ChamberPointStabilizers",
+          "title": "Canonical dual chamber stabilizers",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let S be finite, M a Coxeter matrix, W its Coxeter group, V the canonical real root space, and C={f∈V*: f(α_s)≥0 for all s∈S} its closed dual chamber. For every f∈C, Stab_W(f)=W_{S(f)}, where S(f)={s:f(α_s)=0}. If f=w f₀ with f₀∈C, then Stab_W(f)=w W_{S(f₀)} w⁻¹. No finite-W hypothesis is imposed. The existing Lean declaration dominant_fixed_iff actually has arbitrary index type and requires only the explicitly supplied nonnegative simple-root evaluations of f; use that proved declaration rather than the finite-W regular-point criterion.",
+            "locator": "Statement, especially (4): Stab_W(f)=W_{S(f)} for f in the closed fundamental chamber",
+            "url": "https://alphabetamath.cc/item/thm-cg-dual-chamber-intersections-and-point-stabilizers"
+          },
+          "deps": [
+            "RelativeProductConeComplement"
+          ],
+          "external": [
+            "ExistingDominantStabilizer"
+          ]
+        },
+        {
+          "id": "PuncturedDiskAsphericity",
+          "title": "Finitely punctured disks are wedges of circles",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let $k\\in\\mathbb N$, let $\\operatorname{int}D^2=\\{z\\in\\mathbb C:|z|<1\\}$ be\nthe open unit disc and let $Q\\subseteq\\operatorname{int}D^2$ be a set of\n$k$ distinct points. Then $\\operatorname{int}D^2\\setminus Q$ is homotopy\nequivalent to a wedge of $k$ circles, and for each puncture there is a\npositively oriented meridian loop such that these $k$ meridian classes form a\nfree basis of the fundamental group. Moreover $\\pi_j(\\operatorname{int}D^2\n\\setminus Q)=0$ for every $j\\ge2$. For $k=0$ the wedge is a point and\n$\\operatorname{int}D^2$ is contractible. The same conclusions hold for\n$\\mathbb C$ minus $k$ points under the explicit radial homeomorphism\n$h:\\mathbb C\\to\\operatorname{int}D^2$, $h(w)=w/(1+|w|)$. No choice axiom is\nused.",
+            "locator": "Statement, including zero punctures and all higher homotopy groups",
+            "url": "https://alphabetamath.cc/item/lem-a-finitely-punctured-disk-retracts-to-a-wedge-of-circles"
+          },
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "ClassicalArtinCoverComparison",
+          "title": "Classical product-complement covering and canonical realization comparison",
+          "kind": "theorem",
+          "main": false,
+          "article": {
+            "statement": "For J=∅ the ordinary arrangement complement has a free properly discontinuous W-action and the fundamental-group covering sequence identifies with 1→P→A→W→1.",
+            "locator": "Introduction, (1.1), PDF p.1; §2.2, (2.2)–(2.4) and Artin/pure group discussion, PDF p.5",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "For a finite-rank Vinberg Coxeter realization, the ordinary product-complement covering identifies its π₁ sequence with 1→P→A→W→1 for the presentation-defined Artin and Coxeter groups, over the identity of W. The canonical dual reflection representation is a Vinberg realization. The Coxeter-system Salvetti comparison is W-equivariant and compares quotient homotopy types, so the ordinary spaces and quotients depend only on the Coxeter graph. This contains no nonempty-J normalizer comparison.",
+            "locator": "Potential solution 01, Immediate dependency D-classical; Paris, printed pp.368–369, Theorem 1.2; Theorem 2.5, p.379; Corollaries 3.4–3.5, p.394",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "NormalizerQuotients",
+            "RelativeProductConeComplement"
+          ],
+          "external": []
+        },
+        {
+          "id": "ClassicalAffineAsphericity",
+          "title": "Classical irreducible affine orbit spaces are K(A,1)",
+          "kind": "theorem",
+          "main": false,
+          "article": {
+            "statement": "The classical K(π,1) conjecture for the ordinary Artin arrangement is known for affine types [27]. This is an ordinary, empty-J assertion.",
+            "locator": "Introduction §1.1, PDF p.1, paragraph after (1.1); reference [27] on PDF p.32",
+            "url": "https://arxiv.org/pdf/2509.21915v3"
+          },
+          "portal": {
+            "statement": "For an irreducible affine Coxeter group, the ordinary complex affine-arrangement orbit configuration space is a classifying space for its Artin group. The affine height/realization identification is required to transfer this to the article product-cone convention. This supplies J=∅ only; no relative nonempty-J assertion is part of the input.",
+            "locator": "Potential solution 01, Immediate dependency D-affine; Research question 01, classical-affine-asphericity; Paolini–Salvetti, §2.1 and §8, Theorems 8.14–8.15",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "NormalizerQuotients"
+          ],
+          "external": []
+        },
+        {
+          "id": "CoveringAndProductHomotopyInterfaces",
+          "title": "Actual covering lifts, product homotopy groups and K(G,1) conventions",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Actual coverings have unique homotopy lifting; a path-connected covering of an aspherical base is aspherical, and a surjective covering from an aspherical total space has aspherical base. Based loops and homotopies into finite products are coordinatewise, yielding natural product π₁ isomorphisms and π_n(∏Z_i)=∏π_n(Z_i) for n≥2. The existing TauCeti K(G,1) predicate is actual path-connectedness, higher vanishing and a π₁≅G witness. The report Potential solution 01 additionally requires a CW homotopy model; that requirement is discharged separately.",
+            "locator": "Potential solution 01, Immediate dependencies D-topology, D-homotopy-lifting and D-K",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [],
+          "external": [
+            "TauCetiAsphericity",
+            "TauCetiKpiOne"
+          ]
+        },
+        {
+          "id": "ReducedWordNormalForms",
+          "title": "Reduced free words and free-group normal forms",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let $X$ be a set. The reduced words on $X\\sqcup X^{-1}$ form a group when the\nproduct of reduced words is their concatenation followed by free reduction. The\nmap sending $x\\in X$ to the one-letter word $x$ has the universal property of\nthe free group on $X$.",
+            "locator": "Statement; use with the two-generator infinite-dihedral Artin presentation",
+            "url": "https://alphabetamath.cc/item/thm-reduced-words-form-the-free-group"
+          },
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "SmoothTriangulationCwType",
+          "title": "CW type of paracompact Hausdorff smooth manifolds",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "A finite-dimensional paracompact Hausdorff smooth manifold admits a Whitehead triangulation, hence has CW type. Compactness is not required. For its application one must prove the indicated local Euclidean, Hausdorff and paracompact hypotheses; this does not give a finite CW model of a noncompact arrangement complement.",
+            "locator": "Potential solution 01, Immediate dependencies D-triangulation and D-manifold-convention; Lurie, Whitehead Triangulations (Lecture 3), PDF p.1, Definition 1 and assertion (1); Piecewise Linear Topology (Lecture 2), PDF p.1, Definitions 1–2",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "NormalizerCohomologyFromRestrictedLattice",
+          "title": "Research insight 01: normaliser cohomology, Betti numbers and the complete D4 calculation",
+          "kind": "theorem",
+          "main": true,
+          "article": null,
+          "portal": {
+            "statement": "Assume the Axiom of Choice. Let (W,S) be a finite-rank spherical Coxeter system (S finite and W finite), A its presentation-defined Artin–Tits group, π:A→W the standard projection, P=ker π, and J⊆S. Put G=Norm_W(W_J)/W_J, N(A,J)=Norm_A(A_J)/A_J, and N(P,J)=image(P∩Norm_A(A_J)→N(A,J)). Let E=Θ_J and let Arel=H^J be the set of distinct proper restricted root hyperplanes, with M=E_C∖⋃_{H∈Arel}H_C and Y=M/G. Then, as graded rational algebras,\nH*(N(P,J);Q)≅OS_Q(Arel), and H*(N(A,J);Q)≅OS_Q(Arel)^G,\nwhere g(e_H)=e_{gH}. The underlying comparison can be chosen as the rational winding-class isomorphism e_H↦α_H*η, with ker α_H=H_C and η evaluating to 1 on the positive circle; its complex image is dα_H/(2πiα_H), and it is G-equivariant for g·u=(g⁻¹)*u. Pullback for the finite regular G-cover M→Y identifies H*(Y;Q) with H*(M;Q)^G multiplicatively. In particular b₁(N(P,J))=|Arel| and b₁(N(A,J))=|Arel/G|, including the empty arrangement. Here b_k(Λ)=dim_Q H^k(Λ;Q), and P_Λ(t)=Σ_k b_k(Λ)t^k.\n\nFor the article's D₄ example with trivalent J={2}, use α₁=e₁−e₂, α₂=e₂−e₃, α₃=e₃−e₄, α₄=e₃+e₄, and B one-half the Euclidean dot product. W is the even signed permutation group of order 192, its roots are {±e_i±e_j:i<j}, the normaliser of W_J has order 16, and G has order 8. The mutually orthogonal roots β₁=α₁+α₂+α₃=e₁−e₄, β₂=α₁+α₂+α₄=e₁+e₄, β₃=α₃+α₂+α₄=e₂+e₃ lie orthogonal to α₂; their reflections give all of G. With X=f(α₁), Z=f(α₃), V=f(α₄), the seven restricted equations are X,Z,V,X+Z,X+V,Z+V,X+Z+V. In coordinates y₁=X+Z, y₂=X+V, y₃=Z+V, G acts by independent sign changes. Number the hyperplanes by the equations y₁,y₂,y₃,y₁+y₂+y₃,y₁+y₂−y₃,y₁−y₂+y₃,−y₁+y₂+y₃, respectively. Their orbit sizes are 1,1,1,4, so the first Betti numbers are 7 and 4.\n\nThe rank-two intersection incidences are the three double incidences {1,2},{1,3},{2,3} and six triple incidences {1,4,7},{1,5,6},{2,4,6},{2,5,7},{3,4,5},{3,6,7}. Thus the lattice rank counts are 1,7,9,1; its rank-one Möbius values are −1, a line in m planes has value m−1, and the origin has value −9. The two scalar sign changes have trace polynomial 1+7t+15t²+9t³; each of the six nonscalar sign changes has trace polynomial 1+3t+3t²+t³. For diag(1,1,−1), the fixed rank-two flats are the three axes and the two lines y₃=0, y₁=±y₂; their fixed-poset Möbius values are 1,1,1,0,0 and the origin's is −1, with ranks inherited from the full lattice. Consequently the complete group Poincaré polynomials are\nP_{N(P,J)}(t)=1+7t+15t²+9t³ and P_{N(A,J)}(t)=1+4t+6t²+3t³.\nThe full quotient requires the arrangement lattice together with the induced G-action; no determination from an unlabelled lattice alone is asserted.",
+            "locator": "§1, Research insight 01 · Normalizer cohomology from the restricted intersection lattice: Insight; Numbered argument 1–8, especially all D4 data in 5–8; Immediate dependencies D-choice through D-lattice-character; local source lines 13–97",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "NormalizerQuotients",
+            "RelativeProductConeComplement",
+            "SphericalNormalizerModels",
+            "SphericalFiniteEquivariantSalvettiModels",
+            "OrlikSolomonAlgebra",
+            "ComplexOrlikSolomonComparison",
+            "ArrangementLatticeCharacter",
+            "ClassifyingSpaceRationalCohomology"
+          ],
+          "external": []
+        },
+        {
+          "id": "SphericalNormalizerEulerCharacteristic",
+          "title": "Research insight 02: scalar splitting, polynomial factorization, Euler vanishing and boundary cases",
+          "kind": "theorem",
+          "main": true,
+          "article": null,
+          "portal": {
+            "statement": "Assume the Axiom of Choice. Let (W,S) be a finite-rank Coxeter system with W finite, A its Artin–Tits group, P=ker(A→W), and J⊊S. Define N(P,J) as the image of P∩Norm_A(A_J) in N(A,J), and put E=Θ_J, M=X_J^C, G=N(W,J). Group Euler characteristic means the ordinary Euler characteristic of a finite classifying-space model. For any s∈S∖J let λ(f)=f(α_s), extend λ complex-linearly, and put F={z∈M:λ(z)=1}. The functional is nonzero on E and has no zeros on M. There is a homeomorphism M≅C*×F with maps z↦(λ(z),z/λ(z)) and (a,w)↦aw. F is nonempty and is a retract of M. Its rational homology is finite-dimensional in each degree and vanishes in sufficiently high degrees; no finite-CW claim about F is required.\n\nWith H_{−1}(F;Q)=0, there are short exact sequences 0→H_n(F;Q)→H_n(M;Q)→H_{n−1}(F;Q)→0, so b_n(M)=b_n(F)+b_{n−1}(F). Hence P_{N(P,J)}(t)=(1+t)P_F(t), where P_F(t)=Σ_{n≥0}dim_Q H_n(F;Q)t^n is a polynomial with nonnegative integer coefficients. The finite equivariant Salvetti order-complex models give χ(M)=|G|χ(M/G). Therefore χ(N(P,J))=χ(N(A,J))=0.\n\nFor the boundary case J=S, the relative complement is a point, both normaliser quotients (and N(P,J)) are trivial, and both Euler characteristics are 1. In the proper-J case with dim E=1, the distinct relative arrangement is the single hyperplane {0}, M=C*, F is a point, and P_{N(P,J)}(t)=1+t. The chosen product homeomorphism need not be G-equivariant, and it makes no product claim for M/G.",
+            "locator": "§1, Research insight 02 · Vanishing Euler characteristic outside the zero-dimensional case: Insight; Numbered argument 1–7, including the exact-sequence refinement in 4 and both boundary checks in 7; local source lines 99–175",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "NormalizerQuotients",
+            "RelativeProductConeComplement",
+            "SphericalNormalizerModels",
+            "SphericalFiniteEquivariantSalvettiModels",
+            "FiniteHomologyEulerInterfaces"
+          ],
+          "external": []
+        },
+        {
+          "id": "AffineRelativeGeometricPartialResults",
+          "title": "Research question 01: all proved affine geometric subresults and the A2 infinite-homology example",
+          "kind": "theorem",
+          "main": true,
+          "article": null,
+          "portal": {
+            "statement": "Work in ZFC with a finite-rank irreducible affine Coxeter system (W,S), |S|≥3, its Artin–Tits group A and a nonempty proper J⊊S. Use the canonical real Coxeter form, which is positive semidefinite of corank one, and the article's product-cone relative complement M=(I_J+iI_J)∖⋃H_C in E_J=Θ_J. Let δ=Σ_s δ_sα_s span the radical with every δ_s>0 and let h(f)=f(δ). Every element of W fixes δ, so h is invariant. Writing U for the union of translates of the closed fundamental chamber, U={f:h(f)>0}∪{0}; since J is proper, I_J={f∈E_J:h(f)>0}, and these points lie in the ambient Tits-cone interior. Every proper standard parabolic is finite. Also Fix(W_J)=E_J.\n\nPut r=|S∖J|, F_J={f∈E_J:h(f)=1}, and Q={a∈C:Re a>0, Im a>0}. Intersect the proper restricted root hyperplanes with F_J, discarding empty intersections and repetitions, to form the affine arrangement A_J. Its complexified slice F_{J,C} has dimension r−1. There is a homeomorphism\nM≅Q×(F_{J,C}∖⋃_{L∈A_J}L_C), z↦(h(z),z/h(z)), with inverse (a,w)↦aw.\n\nIf r=1 (J maximal proper), the slice is a point and its arrangement empty. Thus M≅Q is contractible. The Coxeter normaliser is Norm_W(W_J)=W_J, so N(W,J)=1. In this case the full assertion assigned in Research question 01 (the compatible Artin/covering extension comparison and the stated K(N(A,J),1) model) is equivalent to Norm_A(A_J)=A_J. This is an equivalence isolating an unresolved assertion, not a claim that the Artin self-normaliser statement is proved.\n\nIf r=2, choose a real affine coordinate on F_J. Its restricted affine arrangement is a locally finite set Λ⊆R and M≅Q×(C∖Λ). The complement is path-connected and π_n(M)=0 for every n≥2. The r=1 case has the same higher vanishing. In particular every nonempty proper J in irreducible affine rank three has upstairs higher-homotopy vanishing. No identification of the Artin normaliser extension, or full downstairs classifying-group assertion, follows from these claims alone.\n\nFor the explicit nonempty-J example of type Ã₂ with indices {0,1,2}, all off-diagonal labels 3 and J={1}, take δ=α₀+α₁+α₂ and w=s₀s₁s₂s₁. Then wα₂=α₂−δ and wδ=δ; hence α₂−nδ is a root for every integer n. In coordinates a=f(δ), b=f(α₂) on E_J, these roots give distinct restricted hyperplanes b−na=0. The puncture set Λ contains every integer. Meridians around the integers have Kronecker-delta winding evaluations under ζ↦(ζ−n)/|ζ−n| and give integrally independent classes in H₁. Consequently M has infinitely generated integral H₁ and no finite CW homotopy model. This imposes no finite-model obstruction downstairs. When r≥3 the higher-dimensional normalized arrangement's asphericity remains unresolved in this report, as does the general nonempty-J affine Artin normaliser comparison.",
+            "locator": "§2, Research question 01: Potential solution (proved geometric subresults); Numbered argument 2–8; Author and reviewer gaps and Remaining gaps distinguish the unresolved Artin assertion; local source lines 179–278",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "NormalizerQuotients",
+            "RelativeProductConeComplement",
+            "AlgebraicNormalizerExactSequence",
+            "AffinePositiveRadical",
+            "AffineSliceRealization",
+            "ChamberPointStabilizers",
+            "PuncturedDiskAsphericity",
+            "FiniteHomologyEulerInterfaces",
+            "CoveringAndProductHomotopyInterfaces"
+          ],
+          "external": [
+            "ExistingRelativeLocalFiniteness"
+          ]
+        },
+        {
+          "id": "PartialProductFamilyNormalizerSolution",
+          "title": "Potential solution 01: complete product-family normaliser theorem, all factor classes and examples",
+          "kind": "theorem",
+          "main": true,
+          "article": null,
+          "portal": {
+            "statement": "Work in ZFC with finite-rank Coxeter systems and the report's product-cone complements. For a pair (W,J), the complete Theorem 1.8 assertion means an isomorphism between 1→N(P,J)→N(A,J)→G→1 and 1→π₁(M,x)→π₁(M/G,x̄)→G→1 inducing the identity of G=N(W,J), together with both classifying-space assertions M≃K(N(P,J),1) and M/G≃K(N(A,J),1), including CW homotopy type.\n\nThis complete assertion is closed under finite Coxeter direct products. Explicitly, let S=⊔_i S_i be a finite partition with cross-factor Coxeter labels 2 and J_i=J∩S_i. Then W=∏W_i, A=∏A_i, W_J=∏W_{J_i}, A_J=∏A_{J_i}, π=∏π_i and P=∏P_i. Both normalisers split componentwise; N(A,J)≅∏N(A_i,J_i), N(W,J)≅∏N(W_i,J_i) and N(P,J)≅∏N(P_i,J_i), with the actual injections and quotient maps given by the product maps. The canonical representation, relative spaces and relative cone interiors split; restricted hyperplanes are cylindrical over factor hyperplanes. Thus M≅∏M_i equivariantly and M/G≅∏(M_i/G_i). The quotient covering is the product of the factor coverings. The induced fundamental-group identifications, injections and deck endpoint maps are componentwise, so factor extension comparisons give a product comparison over the identity of ∏G_i. Higher homotopy groups also split, yielding upstairs and downstairs asphericity from the factors. The stated family has finite-dimensional paracompact Hausdorff smooth manifold models (including points), with free properly discontinuous quotient actions; smooth triangulation supplies CW type for both spaces and their finite products.\n\nConsequently the complete assertion holds if every factor pair is of one of these four classes: (i) W_i is spherical, with arbitrary J_i; (ii) W_i is irreducible affine and J_i=∅; (iii) W_i is infinite dihedral and J_i is a singleton; or (iv) J_i=S_i, with W_i otherwise arbitrary of finite rank. The spherical input retains its Choice hypothesis. The empty-J affine input is the classical affine theorem, with the canonical product-cone complement compared to Q times the ordinary complex affine-arrangement complement by homogenization and division by nonzero complex height; this is not a nonempty-J affine normaliser theorem.\n\nFor J=S in any finite rank, Θ_J={0}, its relative cone interior is {0}, the arrangement is empty and M is a point; all three normaliser groups in the sequences are trivial. For infinite dihedral W=⟨s,t | s²=t²=1⟩ and J a singleton, A=F(σ_s,σ_t), Norm_W(W_J)=W_J and Norm_A(A_J)=A_J; hence N(A,J)=N(P,J)=N(W,J)=1 and M≅(0,∞)². More explicitly, if x=f(α_s), y=f(α_t), a=x+y and b=x, the dual generators fix a and send b to −b and 2a−b. The Tits cone is {a>0}∪{0}, the root hyperplanes are b=ka for k∈Z, and the singleton relative cone is a positive ray. Interchange s,t for the other singleton.\n\nIn particular the complete assertion holds for every J when every irreducible component has rank at most two: finite dihedral and rank-one components are spherical, and the infinite-dihedral empty, singleton and full subsets are all covered. For the concrete mixed example of two infinite-dihedral factors and J={s₁}, N(A,J)≅F(σ_{s₂},σ_{t₂}), N(W,J)≅W₂, N(P,J)≅ker(A₂→W₂), and M≅Q²×(C∖Z), where Q={Re z>0, Im z>0}. This example has the asserted asphericity and compatible group identifications without a general finite-CW assertion. The product-family result proves neither Conjecture 1.10 in general nor a new irreducible affine nonempty-proper-J case of rank at least three.",
+            "locator": "§3, Potential solution 01: Potential solution (Evidence status: Proved partial result); Numbered argument 1–12, including CW type in 11 and the rank-two and mixed examples in 12; local source lines 282–377",
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions"
+          },
+          "deps": [
+            "NormalizerQuotients",
+            "RelativeProductConeComplement",
+            "AlgebraicNormalizerExactSequence",
+            "SphericalNormalizerModels",
+            "ClassicalArtinCoverComparison",
+            "ClassicalAffineAsphericity",
+            "ReducedWordNormalForms",
+            "CoveringAndProductHomotopyInterfaces",
+            "SmoothTriangulationCwType"
+          ],
+          "external": []
+        }
+      ],
+      "external": [
+        {
+          "id": "ExistingNormalizerQuotient",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Artin.normalizerQuotient",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Artin/ExactSequence.lean",
+          "usage": "Actual presentation-defined Artin parabolic normalizer quotient; arbitrary I : Type*, CoxeterMatrix I, and J : Set I. Imported by ArtinDeligne and used in the compiled reuse endpoint; no spherical assumption on this definition. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingPureNormalizerImage",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Artin.pureNormalizerImage",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Artin/ExactSequence.lean",
+          "usage": "Actual image subgroup of the pure-intersection quotient map. Used literally in the checked endpoints; do not replace by an independently defined normalizer in P. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingAlgebraicExactSequence",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Artin.lemma_2_8",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Artin/ExactSequence.lean",
+          "usage": "Directly reused in InspectAvailable.lean. For arbitrary I, M and J, proves injectivity, range=kernel, and terminal surjectivity. No finite-W, finite-I or assumed normalizer-surjectivity hypothesis. Import ArtinDeligne, or defining module ArtinNormalisers.Artin.ExactSequence. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingRelativeSubspace",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Theorem18.relativeSubspace",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Theorem18/Geometry.lean",
+          "usage": "Reused relative dual coordinate subspace. Arbitrary index type; pointwise dual coordinate topology specializes to ordinary Euclidean topology in finite rank. Imported by the checked ArtinDeligne environment. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingRestrictedArrangement",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Theorem18.restrictedArrangement",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Theorem18/Geometry.lean",
+          "usage": "Reused set of distinct proper restricted root hyperplanes; duplicate root indices are removed by a set image. Available with arbitrary I, M and J. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingSphericalComplement",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Theorem18.Complement",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Theorem18/Geometry.lean",
+          "usage": "Existing complement of restricted H×H in the FULL relative dual product. This agrees with the article product-cone complement for finite W. Its definability for arbitrary M does not make it the nonspherical product-cone complement. Reused only at its valid spherical interface. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingSphericalTheorem",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Deligne5.theorem_1_8",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/deligne/ArtinDeligne/Theorem18.lean",
+          "usage": "Directly reused by compiled InspectAvailable.lean through import ArtinDeligne. Exact hypotheses: {I : Type*}, M : CoxeterMatrix I, [Finite M.Group], J : Set I, x : Theorem18.Complement M J. Conclusion is actualNormalizerDiagrams M J x and both literal TauCeti K(G,1) predicates. Includes both actual exact rows, commuting squares with identity on the actual Coxeter quotient, normalized/raw and positive traversal conventions, and positive ribbon-path labeling. The finite-group hypothesis must remain. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingAllBasepoints",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Deligne5.theorem_1_8_all_basepoints",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/deligne/ArtinDeligne/Theorem18.lean",
+          "usage": "Checked importable endpoint with {I : Type*}, M, [Finite M.Group], J, and all complement and orbit basepoints, including J=∅, J=univ and rank zero. Supplies no arbitrary-type or affine extension. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingSphericalDiagrams",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Deligne5.actualNormalizerDiagrams",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/deligne/ArtinDeligne/Theorem18.lean",
+          "usage": "The actual full compatibility predicate retained verbatim in the checked spherical theorem. Its definition includes finite M.Group; its full source and printed type were inspected. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "TauCetiAsphericity",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "62bbc0596dc3539d488232e4e924a338548ea0a9",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.IsAspherical",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/62bbc0596dc3539d488232e4e924a338548ea0a9/TauCeti/AlgebraicTopology/EilenbergMacLane/Basic.lean",
+          "usage": "Actual inherited predicate used by the existing theorem: PathConnectedSpace X and ∀ n, Subsingleton (π_(n+2) X x). It is not merely a fundamental-group assertion. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "TauCetiKpiOne",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "62bbc0596dc3539d488232e4e924a338548ea0a9",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.IsEilenbergMacLaneSpaceOne",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/62bbc0596dc3539d488232e4e924a338548ea0a9/TauCeti/AlgebraicTopology/EilenbergMacLane/Basic.lean",
+          "usage": "Actual inherited predicate used in InspectAvailable.lean: IsAspherical X x ∧ Nonempty (FundamentalGroup X x ≃* G). It contains NO CW-type assertion. The new report uses a stronger CW-model convention in its product solution, so its separate CW obligation is retained. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "MathlibCoxeterMatrix",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "license": "Apache-2.0",
+          "declaration": "CoxeterMatrix",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/Coxeter/Matrix.lean",
+          "usage": "Actual matrix structure in the checked existing endpoint and direct reuse statements. Used at arbitrary index type; no finite-rank or finite-group inference is built into this definition. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "MathlibFundamentalGroup",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "license": "Apache-2.0",
+          "declaration": "FundamentalGroup",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+          "usage": "Actual fundamental group used by the inherited normalizer diagrams and TauCeti K(G,1) predicate. Reachable through the compiled reused endpoint; product-specific results remain candidates until a new product proof consumes them. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "MathlibHomotopyGroup",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "license": "Apache-2.0",
+          "declaration": "HomotopyGroup",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+          "usage": "Actual generalized cubical homotopy quotient underlying the inherited all-degree asphericity predicate. This is an actual transitive endpoint dependency, not a stand-in marker for higher vanishing. Reused/checked in the current import environment; this inventory does not claim a completed Lean proof of any of the four new report endpoints."
+        },
+        {
+          "id": "ExistingRelativeCone",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:d396a88b3d1eb6ec5534711440ef4366849581590f6648c8268c57e47f143d73",
+          "license": "Apache-2.0",
+          "declaration": "RelativeCone",
+          "url": "file:///home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/RelativeCone.lean",
+          "usage": "Actual definition directly referenced by ReusedRelativeCone in the trust-zero checked import environment. For {S : Type*} [Finite S], M and J, returns the six-tuple (relative cone, its induced-coordinate interior, retained roots, positive retained roots, negative retained roots, set of restricted hyperplanes). It assumes neither finite W nor spherical J. Import Proofs.RelativeCone, transitively available through the requested theorem modules. This is the real cone data; it does not silently identify the nonspherical complement with the old full-space Complement. The exact current source is uncommitted, hence the content-hash revision and local source URL."
+        },
+        {
+          "id": "ExistingRelativeLocalFiniteness",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:85a295cc7dd4f5c00785f1f6db36ba7559f28f6fa288ba3fd7d50fa92ef8144a",
+          "license": "Apache-2.0",
+          "declaration": "RelativeLocalFiniteness",
+          "url": "file:///home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/RelativeLocalFiniteness.lean",
+          "usage": "Directly referenced by ReusedRelativeLocalFiniteness and checked with lean --trust=0. For finite S, arbitrary Coxeter matrix M and arbitrary J, proves a positive-radius relative ball contained in the relative cone with finitely many meeting restricted hyperplanes, and an open neighbourhood version inside the relative interior. No finite-W or finite-W_J hypothesis. Import Proofs.RelativeLocalFiniteness. Reuse for normalized affine slice local finiteness; do not redo the completed proof. Current source/compile-evidence hashes match. Uncommitted source is pinned by its actual SHA256."
+        },
+        {
+          "id": "ExistingDominantStabilizer",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Landmark1.dominant_fixed_iff",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/landmarks/ArtinLandmarks/Dominant.lean",
+          "usage": "Actual direct reuse in ReusedChamberPointStabilizer, trust-zero checked. Exact hypotheses: {I : Type*}, M : CoxeterMatrix I, {φ : Theorem18.Dual I}, hφ : IsDominant φ, w : M.Group. Conclusion: dualAction M w φ = φ ↔ w ∈ Artin.coxeterParabolic M (zeroIndices φ). No finite-rank or finite-group assumption. Import ArtinDeligne, defining module ArtinLandmarks.Dominant. Source matches the requested commit. This supplies the affine maximal-parabolic point stabilizer, unlike realRelativeRegular_iff_stabilizer which requires finite W."
+        },
+        {
+          "id": "ExistingParabolicFixedSubspace",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "license": "Apache-2.0",
+          "declaration": "ArtinNormalisers.Theorem18.mem_relativeSubspace_iff_fixed",
+          "url": "https://github.com/lazyinspirit/artin-tits-normalisers-lean/blob/8668c70d25e6c5d63c313bac756052f9c83ee7f0/ArtinNormalisers/Theorem18/NormalizerAction.lean",
+          "usage": "Actual direct reuse in ReusedParabolicFixedSubspace, trust-zero checked. For arbitrary {I : Type*}, M, J and φ : Dual I: φ∈relativeSubspace J iff ∀ w∈Artin.coxeterParabolic M J, dualAction M w φ=φ. Import ArtinDeligne, defining module ArtinNormalisers.Theorem18.NormalizerAction. No finite-W hypothesis; unchanged at the requested commit."
+        },
+        {
+          "id": "VerifiedUniversalBrinkHowlettCover",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:5bec24ee4d24bbe7f15779e89d053bb1b8be0d99d27937460143a241236730d7",
+          "license": "Apache-2.0",
+          "declaration": "UniversalBrinkHowlettCover",
+          "url": "file:///home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/UniversalBrinkHowlettCover.lean",
+          "usage": "Directly used by ReusedUniversalBrinkHowlettCover under the required import Proofs.UniversalBrinkHowlettCover. Its algebraic universal groupoid covering/deck-group clauses are arbitrary-index; the geometric chamber, adjacency and wall-crossing clauses are explicitly inside ∀ finiteRank : Finite S. It proves no relative Artin normaliser K(pi,1) assertion outside spherical type. The full signature and source hash are recorded under investigation.existing_repository.theorem_run_endpoints. No completed new main-result proof is claimed."
+        },
+        {
+          "id": "VerifiedAtomicMatsumoto",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:90b8e744af5302b22cd8a6861a209b723507d47d2a59c0d06a683f5ead26b445",
+          "license": "Apache-2.0",
+          "declaration": "AtomicMatsumoto",
+          "url": "file:///home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/AtomicMatsumoto.lean",
+          "usage": "Directly used by ReusedAtomicMatsumoto under the required import Proofs.AtomicMatsumoto. Exact outer scope is {S W : Type*} [Group W], {M : CoxeterMatrix S}, cs : CoxeterSystem M W, J and associate objects I,K; any two StandardExpressions of the same BrinkHowlettGroupoid morphism are related by ReflTransGen AtomicBraidRelations. No Finite S or Finite W assumption. This is verified algebraic infrastructure, not an unproved extension comparison. The full signature and source hash are recorded under investigation.existing_repository.theorem_run_endpoints. No completed new main-result proof is claimed."
+        },
+        {
+          "id": "VerifiedStandardGeodesicCorrespondence",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:188d1a99ab9ebb002d9594ce2c9ddcf4206159373d11b0d59185e2c64707c94c",
+          "license": "Apache-2.0",
+          "declaration": "StandardGeodesicCorrespondence",
+          "url": "file:///home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/StandardGeodesicCorrespondence.lean",
+          "usage": "Directly used by ReusedStandardGeodesicCorrespondence under required import Proofs.StandardGeodesicCorrespondence. Exact hypotheses include [Finite S], [Group W], M, cs : CoxeterSystem M W and J, without finite W or spherical J. It gives the geodesic/standard-expression equivalence, unique prescribed-source geodesic lifts, existence of standard expressions, and the empty-path convention. The finite-rank restriction must remain. The source became available during this investigation; the final complete import and axiom checks use the actual new source, not its earlier documentation. The full signature and source hash are recorded under investigation.existing_repository.theorem_run_endpoints. No completed new main-result proof is claimed."
+        }
+      ],
+      "investigation": {
+        "status": "completed_endpoint_inventory_and_source_investigation; new_main_proofs_not_claimed",
+        "request_preserved_verbatim": "Formalize all concrete new results, including all asserted conclusions and proved partial results, on the Alphabeta Math open-questions-and-potential-solutions page: https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions. The complete local page is /home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions.md. Read every entry and enumerate all mathematically stated new results, including the two research insights, the proved geometric subresults within Research question 01, and the stated partial product-family solution to Conjecture 1.10. Include complete hypotheses, all explicit consequences and examples as appropriate; do not reduce scope or omit nontrivial components. Separate unresolved questions and strategies from proved claims: the general relative conjecture and unresolved affine normaliser assertion are not logical suppliers and must not be assumed or described as proved. Treat the report as the original statement for new results; cite direct report URL and precise section/entry names. For a result not stated in the article set item.article to null; never invent original-article theorem numbers, statements, or pages. Use the article only for exact contextual attribution when actually applicable. Use the original frozen v3 arXiv article https://arxiv.org/pdf/2509.21915 and its local PDF/text /home/lazyinspirit/Projects/workflow-engines/.research-workflow/artin-tits-normalisers-2509-21915-20261113/article.pdf and article.txt. Study the entire relevant Alphabeta dependency graph rooted at /home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/ and /home/lazyinspirit/Projects/prestige-math-library/items/, then identify up to 20 important prerequisites. Existing repo /home/lazyinspirit/Projects/artin-tits-normalisers-lean at source commit 8668c70d25e6c5d63c313bac756052f9c83ee7f0 already proves Theorem 1.8; import ArtinDeligne and reuse its actual declarations and all available prerequisites with exact scope and provenance. Search mathlib and other GitHub Lean proofs and keep full external proof provenance. Avoid assuming an open conjecture or external mathematical theorem as a fresh axiom; compile and check all proof dependencies. Do not review proof steps; translation reviewers inspect endpoints only. If an original article statement is defective according to https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects use the corrected portal statement. Follow the user-directed finite-rank geometric convention; do not conflate finite rank with finite Coxeter group. This proof phase must finish before either related run proceeds to Step 5. Do not push or publish; leave all work and commits local. Main proof agents and helpers must not review translations. Planning correction from the user’s explicit minimality and endpoint-only review requirements: the preceding investigation at /home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/overexpanded-prerequisite-plan.json chose 39 main items by turning numbered argument steps, classical inputs and intermediate facts into separately reviewed main results. This is overexpanded. Reuse its source investigation and preserve every requested mathematical conclusion, but select main results by the actual page-level stated result endpoints: Research insight 01 (all cohomology, Betti and D4 conclusions together); Research insight 02 (all splitting, polynomial, Euler and boundary conclusions together); the explicitly proved geometric subresults in Research question 01 (combine all stated partial conclusions and concrete examples, without assuming the unresolved Artin normaliser claim); and the proved partial product-family solution in Potential solution 01 (all claimed classes and examples together). If the page itself contains another distinct stated new-result endpoint, include it with precise evidence. Group conjunctions and examples in their originating endpoint, not as individual proof-step main items. Identify at most 20 genuinely important prerequisites across all results. Ordinary proof-step lemmas belong inside Lean proofs, not in the reviewed endpoint inventory. Honor exact statement scopes and do not omit claims merely to reduce item count. User direction: the four new results should use prerequisites already formally proved in this repository. Inspect and fully reuse applicable existing declarations from /home/lazyinspirit/Projects/artin-tits-normalisers-lean/, including the verified ArtinDeligne Theorem 1.8 library and theorems13-14/Proofs/ and evidence/ from the just-completed theorem run. The new package explicitly imports ArtinDeligne, Proofs.UniversalBrinkHowlettCover, Proofs.AtomicMatsumoto, and Proofs.StandardGeodesicCorrespondence. Read their actual types and hypotheses. Do not reinvent a proved prerequisite or treat narrower finite-rank or spherical results as arbitrary-type results; cite exact source and revision, and identify genuinely missing inputs. A partial graph audit from the interrupted previous planner is at /home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/interrupted-graph-audit.json; the earlier complete source investigation remains in evidence/overexpanded-prerequisite-plan.json.",
+        "task_context": {
+          "title": "Artin–Tits normalisers: new research results",
+          "request": "Formalize all concrete new results, including all asserted conclusions and proved partial results, on the Alphabeta Math open-questions-and-potential-solutions page: https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions. The complete local page is /home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions.md. Read every entry and enumerate all mathematically stated new results, including the two research insights, the proved geometric subresults within Research question 01, and the stated partial product-family solution to Conjecture 1.10. Include complete hypotheses, all explicit consequences and examples as appropriate; do not reduce scope or omit nontrivial components. Separate unresolved questions and strategies from proved claims: the general relative conjecture and unresolved affine normaliser assertion are not logical suppliers and must not be assumed or described as proved. Treat the report as the original statement for new results; cite direct report URL and precise section/entry names. For a result not stated in the article set item.article to null; never invent original-article theorem numbers, statements, or pages. Use the article only for exact contextual attribution when actually applicable. Use the original frozen v3 arXiv article https://arxiv.org/pdf/2509.21915 and its local PDF/text /home/lazyinspirit/Projects/workflow-engines/.research-workflow/artin-tits-normalisers-2509-21915-20261113/article.pdf and article.txt. Study the entire relevant Alphabeta dependency graph rooted at /home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/ and /home/lazyinspirit/Projects/prestige-math-library/items/, then identify up to 20 important prerequisites. Existing repo /home/lazyinspirit/Projects/artin-tits-normalisers-lean at source commit 8668c70d25e6c5d63c313bac756052f9c83ee7f0 already proves Theorem 1.8; import ArtinDeligne and reuse its actual declarations and all available prerequisites with exact scope and provenance. Search mathlib and other GitHub Lean proofs and keep full external proof provenance. Avoid assuming an open conjecture or external mathematical theorem as a fresh axiom; compile and check all proof dependencies. Do not review proof steps; translation reviewers inspect endpoints only. If an original article statement is defective according to https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects use the corrected portal statement. Follow the user-directed finite-rank geometric convention; do not conflate finite rank with finite Coxeter group. This proof phase must finish before either related run proceeds to Step 5. Do not push or publish; leave all work and commits local. Main proof agents and helpers must not review translations. Planning correction from the user’s explicit minimality and endpoint-only review requirements: the preceding investigation at /home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/overexpanded-prerequisite-plan.json chose 39 main items by turning numbered argument steps, classical inputs and intermediate facts into separately reviewed main results. This is overexpanded. Reuse its source investigation and preserve every requested mathematical conclusion, but select main results by the actual page-level stated result endpoints: Research insight 01 (all cohomology, Betti and D4 conclusions together); Research insight 02 (all splitting, polynomial, Euler and boundary conclusions together); the explicitly proved geometric subresults in Research question 01 (combine all stated partial conclusions and concrete examples, without assuming the unresolved Artin normaliser claim); and the proved partial product-family solution in Potential solution 01 (all claimed classes and examples together). If the page itself contains another distinct stated new-result endpoint, include it with precise evidence. Group conjunctions and examples in their originating endpoint, not as individual proof-step main items. Identify at most 20 genuinely important prerequisites across all results. Ordinary proof-step lemmas belong inside Lean proofs, not in the reviewed endpoint inventory. Honor exact statement scopes and do not omit claims merely to reduce item count. User direction: the four new results should use prerequisites already formally proved in this repository. Inspect and fully reuse applicable existing declarations from /home/lazyinspirit/Projects/artin-tits-normalisers-lean/, including the verified ArtinDeligne Theorem 1.8 library and theorems13-14/Proofs/ and evidence/ from the just-completed theorem run. The new package explicitly imports ArtinDeligne, Proofs.UniversalBrinkHowlettCover, Proofs.AtomicMatsumoto, and Proofs.StandardGeodesicCorrespondence. Read their actual types and hypotheses. Do not reinvent a proved prerequisite or treat narrower finite-rank or spherical results as arbitrary-type results; cite exact source and revision, and identify genuinely missing inputs. A partial graph audit from the interrupted previous planner is at /home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/interrupted-graph-audit.json; the earlier complete source investigation remains in evidence/overexpanded-prerequisite-plan.json.",
+          "article": "https://arxiv.org/pdf/2509.21915",
+          "portal": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions",
+          "directory": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights",
+          "github": "lazyinspirit/artin-tits-normalisers-lean",
+          "visibility": "public",
+          "lean": "leanprover/lean4:v4.36.0-rc2",
+          "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "imports": [
+            "ArtinDeligne",
+            "Proofs.UniversalBrinkHowlettCover",
+            "Proofs.AtomicMatsumoto",
+            "Proofs.StandardGeodesicCorrespondence"
+          ],
+          "existing": true,
+          "defectReport": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects",
+          "deferCloseout": true,
+          "moduleRoot": "ResearchProofs"
+        },
+        "selection": {
+          "main_count": 4,
+          "prerequisite_count": 20,
+          "main_ids": [
+            "NormalizerCohomologyFromRestrictedLattice",
+            "SphericalNormalizerEulerCharacteristic",
+            "AffineRelativeGeometricPartialResults",
+            "PartialProductFamilyNormalizerSolution"
+          ],
+          "criterion": "Exactly the four actual report-entry result endpoints requested by the user. Conjunctions, refinements and examples remain inside their originating endpoint. No argument step, classical input or unresolved question is promoted to a separate main result.",
+          "additional_endpoint_check": "Read every entry and heading on the complete report page. No fifth distinct proved page-level result endpoint is stated.",
+          "prior_overexpansion_correction": "The earlier plan has 39 main items and 20 prerequisites. Its useful source/search investigation was reused; its main-item partition is replaced by this four-endpoint inventory.",
+          "prerequisite_semantics": "Selected important mathematical interfaces, not a demand to reprove completed repository results. Their formal availability is distinguished below. Ordinary local calculations and proof-step lemmas stay inside the four eventual Lean proofs.",
+          "external_usage_semantics": "External entries identify actual declarations used in the trust-zero checked re-exports or their inherited endpoint dependencies. Their use in a new main proof is not claimed. Searched-only candidates are confined to investigation.search.",
+          "article_attribution": "All four new report endpoints have article=null. Shared contextual D4 data does not make its new cohomology theorem an article theorem."
+        },
+        "source_access": {
+          "report": {
+            "path": "/home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions.md",
+            "sha256": "d16ff3cf2764df05294f8d7d999ce3b8d4053b5bae5f1663eb4a5e74a6197634",
+            "bytes": 105505,
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions",
+            "reading": "Read all four entries, including each Insight/Potential solution, numbered argument, immediate dependencies, stated gaps, sources and review limits. Historical author/reviewer reading records are not represented as my own source reading."
+          },
+          "defect_report": {
+            "path": "/home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects.md",
+            "sha256": "261a8f19612f4c6af49338d6da9784f31ba24088cd22262482349247b4127412",
+            "bytes": 13162,
+            "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects",
+            "reading": "Read all ten findings and their corrections; retained corrected statements and scope restrictions."
+          },
+          "article_pdf": {
+            "path": "/home/lazyinspirit/Projects/workflow-engines/.research-workflow/artin-tits-normalisers-2509-21915-20261113/article.pdf",
+            "sha256": "7a18b3e54c6edce92d8256afe6eae4da0d0483b58f3654a338e90a6b745f83da",
+            "bytes": 1885756,
+            "url": "https://arxiv.org/pdf/2509.21915v3",
+            "reading": "Available frozen PDF. No claim of fresh rendering or visual reading of all pages."
+          },
+          "article_text": {
+            "path": "/home/lazyinspirit/Projects/workflow-engines/.research-workflow/artin-tits-normalisers-2509-21915-20261113/article.txt",
+            "sha256": "d98828d0f8f7d179ca8437bc6d98b7f8f7f50ae94012fdca1243cb4024390876",
+            "bytes": 122205,
+            "url": "https://arxiv.org/pdf/2509.21915v3",
+            "reading": "Loaded the complete frozen extracted text for article-wide attribution/search. Read introductory assertions on pp.1–4, canonical and normaliser definitions on pp.5–7, relative complement/covering on p.13, spherical endpoints on pp.26–27 and D4 arrangement on pp.27–28; checked numbered endpoint locators through the stored attribution graph. This is endpoint/source-scope inspection, not a fresh proof-step correctness review or full visual article audit."
+          },
+          "live_access": [
+            {
+              "file": "github-orlik-search.json",
+              "url": "https://api.github.com/search/repositories?q=Orlik%20Solomon",
+              "bytes": 10978,
+              "status": "ok"
+            },
+            {
+              "file": "github-artin-search.json",
+              "url": "https://api.github.com/search/repositories?q=Artin%20language%3ALean",
+              "bytes": 46306,
+              "status": "ok"
+            },
+            {
+              "file": "os-readme.txt",
+              "url": "https://raw.githubusercontent.com/adamtopaz/OrlikSolomon/1568c3994d24e53d39471ffe810cb076cfbccc8c/README.md",
+              "bytes": 20942,
+              "status": "ok"
+            },
+            {
+              "file": "os-main.lean",
+              "url": "https://raw.githubusercontent.com/adamtopaz/OrlikSolomon/1568c3994d24e53d39471ffe810cb076cfbccc8c/OrlikSolomon/MainTheorem.lean",
+              "bytes": 62554,
+              "status": "ok"
+            },
+            {
+              "file": "os-license.txt",
+              "url": "https://raw.githubusercontent.com/adamtopaz/OrlikSolomon/1568c3994d24e53d39471ffe810cb076cfbccc8c/LICENSE",
+              "bytes": 11357,
+              "status": "ok"
+            },
+            {
+              "file": "report-live.html",
+              "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions",
+              "bytes": 965947,
+              "status": "ok"
+            }
+          ],
+          "access_resolution": "All required local report, defect, article and dependency sources are readable. Fresh public report retrieval also succeeded (965947 bytes), unlike the earlier investigation’s historical 403 attempts. StandardGeodesicCorrespondence was initially absent; it appeared in the externally maintained source repository during the investigation and was then inspected and successfully imported. There is no unresolved required-source access failure at closeout.",
+          "reading_limits": "All 2738 dependency sources were programmatically decoded, hashed and parsed for dependencies/statements/hypotheses. Selected and directly used supplier endpoints were read. This does not claim manual reading or proof review of every foundational item, external paper, or historical source record. No translation review was performed."
+        },
+        "graph_coverage": {
+          "graph_sha256": "778504bc0c09a3c5c0f282ca6be8e05bfa4324a9f1dfb377a5da63584572c41a",
+          "portal_nodes": 275,
+          "global_nodes": 2463,
+          "total_nodes": 2738,
+          "edges": 15683,
+          "loaded_and_parsed": 2738,
+          "source_bytes": 11610076,
+          "missing": [],
+          "snapshot_hash_mismatches": [],
+          "parse_errors": [],
+          "dependency_mismatches": [],
+          "dangling_dependencies": [],
+          "cycles": [],
+          "open_problem_nodes": [
+            "op-classical-kpi-artin-tits-normalisers",
+            "op-normaliser-kpi-artin-tits-normalisers"
+          ],
+          "endpoint_reachability": {
+            "ResearchInsightOne": {
+              "local_roots": [
+                "thm-main-kpi-summary-artin-tits-normalisers",
+                "def-normaliser-quotients-artin-tits-normalisers",
+                "def-relative-complement-artin-tits-normalisers",
+                "math:thm-cg-root-length-criterion-and-faithfulness",
+                "math:def-axiom-of-choice"
+              ],
+              "nodes": 1540,
+              "open_problem_ancestors": []
+            },
+            "ResearchInsightTwo": {
+              "local_roots": [
+                "rem-finite-classifying-complexes-artin-tits-normalisers",
+                "prop-relative-cover-artin-tits-normalisers",
+                "def-relative-cone-artin-tits-normalisers",
+                "def-normaliser-quotients-artin-tits-normalisers"
+              ],
+              "nodes": 1775,
+              "open_problem_ancestors": []
+            },
+            "ResearchQuestionOneGeometricResults": {
+              "local_roots": [
+                "math:lem-cg-positive-radical-and-affine-gram-exclusions",
+                "math:thm-cg-affine-gram-classification-and-euclidean-realization",
+                "math:thm-cg-dual-chamber-intersections-and-point-stabilizers",
+                "math:thm-cg-tits-cone-interior-and-local-finiteness",
+                "math:lem-a-finitely-punctured-disk-retracts-to-a-wedge-of-circles",
+                "def-relative-complement-artin-tits-normalisers"
+              ],
+              "nodes": 1492,
+              "open_problem_ancestors": []
+            },
+            "PotentialSolutionOne": {
+              "local_roots": [
+                "thm-main-kpi-summary-artin-tits-normalisers",
+                "math:thm-reduced-words-form-the-free-group",
+                "math:thm-homotopy-lifting-for-covering-maps",
+                "math:def-eilenberg-maclane-space",
+                "def-relative-complement-artin-tits-normalisers"
+              ],
+              "nodes": 1540,
+              "open_problem_ancestors": []
+            }
+          },
+          "source_contract_owner_count": 61,
+          "source_contract_count": 96,
+          "pages": {
+            "coxeter-arrangement-prerequisites": {
+              "level": 0,
+              "deps": []
+            },
+            "groupoid-topology-ribbon-prerequisites": {
+              "level": 1,
+              "deps": [
+                "coxeter-arrangement-prerequisites"
+              ]
+            },
+            "article": {
+              "level": 2,
+              "deps": [
+                "coxeter-arrangement-prerequisites",
+                "groupoid-topology-ribbon-prerequisites"
+              ]
+            }
+          },
+          "reading_semantics": "Every local dependency source was loaded, UTF-8 decoded, hashed and YAML/section parsed. Statements and hypotheses of selected and directly used suppliers were inspected separately. This is a declared-graph audit, not manual reading or proof-step review of all 2738 items. Source metadata reading_limits fields retain historical source authorship and are not fresh reading claims.",
+          "stored_graph_path": "/home/lazyinspirit/Projects/prestige-math-library/research-portal/artin-tits-normalisers-2509-21915/graph.json",
+          "fresh_audit": {
+            "path": "/tmp/lean-agent-YiO1za/source-audit.json",
+            "sha256": "1c020c998fd09f9a611c742ac283bea096747e73f346e73a2c46089b528ed369",
+            "bytes": 284502
+          },
+          "fresh_extracted_contracts": {
+            "path": "/tmp/lean-agent-YiO1za/source-contracts.json",
+            "sha256": "e55c64046ca9004bfe544d589ff9294a771d285d0fec5511d52191d21637238b",
+            "bytes": 6249707
+          },
+          "prior_interrupted_audit": {
+            "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/interrupted-graph-audit.json",
+            "sha256": "2a3011f24a86b2413a439f46f0981a33bd1c3b3f2847851c17305e7bbb350975",
+            "bytes": 230938
+          },
+          "logical_boundary": "Reachability counts are the declared local mathematical closure of the listed report suppliers, including foundational items. Classical literature contracts recorded directly in the report are separate leaves; parsed metadata is not a proof of those contracts. Neither open-problem node lies in these endpoint supplier closures. Mere body cross-references to later results are not automatically promoted to logical assumptions."
+        },
+        "existing_repository": {
+          "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean",
+          "repository": "https://github.com/lazyinspirit/artin-tits-normalisers-lean",
+          "requested_revision": "8668c70d25e6c5d63c313bac756052f9c83ee7f0",
+          "observed_head": "1bdd7a76d6447fe84bc46aab09120f20292bf334",
+          "inspection_order": "Inspected existing repository status and ArtinDeligne/relevant theorem-run interfaces before selecting new proof work or searching GitHub.",
+          "required_imports": [
+            "ArtinDeligne",
+            "Proofs.UniversalBrinkHowlettCover",
+            "Proofs.AtomicMatsumoto",
+            "Proofs.StandardGeodesicCorrespondence"
+          ],
+          "checked_core_scopes": [
+            {
+              "declaration": "ArtinNormalisers.Artin.lemma_2_8",
+              "module": "ArtinNormalisers.Artin.ExactSequence",
+              "full_outer_hypotheses": "∀ {I : Type*} (M : CoxeterMatrix I) (J : Set I)",
+              "conclusion": "Injectivity of pureNormalizerInclusion M J; its range equals (normalizerQuotientMap M J).ker; surjectivity of normalizerQuotientMap M J.",
+              "scope": "Genuinely arbitrary rank/type algebra. Reuse terminal surjectivity; do not assume it from A→W surjectivity."
+            },
+            {
+              "declaration": "ArtinNormalisers.Deligne5.theorem_1_8",
+              "module": "ArtinDeligne.Theorem18",
+              "full_outer_hypotheses": "∀ {I : Type*} (M : CoxeterMatrix I) [Finite M.Group] (J : Set I) (x : Theorem18.Complement M J)",
+              "conclusion": "actualNormalizerDiagrams M J x ∧ TauCeti.IsEilenbergMacLaneSpaceOne (Artin.pureNormalizerImage M J) (Complement M J) x ∧ TauCeti.IsEilenbergMacLaneSpaceOne (Artin.normalizerQuotient M J) (OrbitSpace M J) (orbitProjection M J x).",
+              "scope": "Finite actual Coxeter group is essential; finite S alone cannot instantiate it. All J/basepoints are allowed, including empty/full and rank zero. The exact diagram predicate preserves both actual exact rows, both commuting squares, raw/normalized and positive-traversal conventions and positive ribbon-path compatibility."
+            },
+            {
+              "declaration": "ArtinNormalisers.Deligne5.theorem_1_8_all_basepoints",
+              "module": "ArtinDeligne.Theorem18",
+              "full_outer_hypotheses": "∀ {I : Type*} (M : CoxeterMatrix I) [Finite M.Group] (J : Set I)",
+              "conclusion": "The full complement-basepoint bundle for every x, and the orbit K(N(A,J),1) predicate for every y : OrbitSpace M J.",
+              "scope": "Same finite-group restriction. No extra nonemptiness assumption or nonspherical conclusion is inserted."
+            },
+            {
+              "declaration": "ArtinNormalisers.Landmark1.dominant_fixed_iff",
+              "module": "ArtinLandmarks.Dominant",
+              "full_outer_hypotheses": "∀ {I : Type*} (M : CoxeterMatrix I) {φ : Theorem18.Dual I} (hφ : IsDominant φ) (w : M.Group)",
+              "conclusion": "dualAction M w φ = φ ↔ w ∈ Artin.coxeterParabolic M (zeroIndices φ).",
+              "scope": "Arbitrary index type and Coxeter type. This existing theorem actually supplies the point-stabilizer claim required by the affine maximal case."
+            }
+          ],
+          "theorem_run_endpoints": [
+            {
+              "module": "Proofs.AdjacentWallFormula",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/AdjacentWallFormula.lean",
+              "sha256": "75e9b770638952906ce154f1708cd59c5809c673333ccf295e99061c4f602bba",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:75e9b770638952906ce154f1708cd59c5809c673333ccf295e99061c4f602bba",
+              "signature": "theorem AdjacentWallFormula : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  let W",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/AdjacentWallFormula-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.AtomicBraidRelations",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/AtomicBraidRelations.lean",
+              "sha256": "80d8db3b8c3073b3696fbaaef0c1b1d335353e87eb4371b3cd8439254aa9c267",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:80d8db3b8c3073b3696fbaaef0c1b1d335353e87eb4371b3cd8439254aa9c267",
+              "signature": "noncomputable def AtomicBraidRelations : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S),\n  let Obj",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/AtomicBraidRelations-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.AtomicMatsumoto",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/AtomicMatsumoto.lean",
+              "sha256": "90b8e744af5302b22cd8a6861a209b723507d47d2a59c0d06a683f5ead26b445",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:90b8e744af5302b22cd8a6861a209b723507d47d2a59c0d06a683f5ead26b445",
+              "signature": "theorem AtomicMatsumoto : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S) (I K : { L : Set S // ∃ g : W, Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj g)) (CoxeterSystem.parabolic cs L) = CoxeterSystem.parabolic cs J }) (w : (BrinkHowlettGroupoid cs J).Hom I K) (e f : StandardExpressions cs J I K w), Relation.ReflTransGen (AtomicBraidRelations cs J) e.val f.val)",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/AtomicMatsumoto-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.BrinkHowlettGroupoid",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/BrinkHowlettGroupoid.lean",
+              "sha256": "e01cb4ca53ab05ac063cdebbc7187e8d080fe9c9fdf6b319d93035f0cde7da05",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:e01cb4ca53ab05ac063cdebbc7187e8d080fe9c9fdf6b319d93035f0cde7da05",
+              "signature": "noncomputable def BrinkHowlettGroupoid : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S), CategoryTheory.Groupoid { I : Set S // ∃ w : W, Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj w)) (CoxeterSystem.parabolic cs I) = CoxeterSystem.parabolic cs J })",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/BrinkHowlettGroupoid-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.ChamberLabelling",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/ChamberLabelling.lean",
+              "sha256": "d9d20bd0874041984f5b48fb582f3d20d9e78105469ebf53e4de0989a2ea1e01",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:d9d20bd0874041984f5b48fb582f3d20d9e78105469ebf53e4de0989a2ea1e01",
+              "signature": "theorem ChamberLabelling : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  let Θ",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/ChamberLabelling-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.ChamberMorphismCorrespondence",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/ChamberMorphismCorrespondence.lean",
+              "sha256": "d48f3066dabc6531059299a162548078a58aea9f557ab8c43d623d083beaf86b",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:d48f3066dabc6531059299a162548078a58aea9f557ab8c43d623d083beaf86b",
+              "signature": "theorem ChamberMorphismCorrespondence : (∀ {S W : Type*} [Finite S] [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S),\n  let Obj",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/ChamberMorphismCorrespondence-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.ElementaryWallMorphism",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/ElementaryWallMorphism.lean",
+              "sha256": "376bf7160877573abca7a9be1752925f55078aaeb694959b5154087055bfb969",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:376bf7160877573abca7a9be1752925f55078aaeb694959b5154087055bfb969",
+              "signature": "theorem ElementaryWallMorphism : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J I : Set S) (hI : ∃ w : W, Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj w)) (CoxeterSystem.parabolic cs I) = CoxeterSystem.parabolic cs J) (a : S) (ha : a ∉ I), let D : Set S",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/ElementaryWallMorphism-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.FiniteRelativeLongest",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/FiniteRelativeLongest.lean",
+              "sha256": "08b3c101a99314b19ec5b2dab180dac6ab85339f8328c2387b525b51f5f53dbd",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:08b3c101a99314b19ec5b2dab180dac6ab85339f8328c2387b525b51f5f53dbd",
+              "signature": "theorem FiniteRelativeLongest : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (I : Set S) (a b : S), a ∉ I → b ∉ I → a ≠ b → let T : Set S",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/FiniteRelativeLongest-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.FiniteWallPaths",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/FiniteWallPaths.lean",
+              "sha256": "e7227a71cac73a6e54f1e64654c620816e0c91c0e366c3e3a50a36c8b9c3f985",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:e7227a71cac73a6e54f1e64654c620816e0c91c0e366c3e3a50a36c8b9c3f985",
+              "signature": "theorem FiniteWallPaths : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  let W",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/FiniteWallPaths-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.GeneratorsAndStandardLength",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/GeneratorsAndStandardLength.lean",
+              "sha256": "3519093339e164363ace810b2b631e2c4dd438647bff88ac46bc02fb6910bddb",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:3519093339e164363ace810b2b631e2c4dd438647bff88ac46bc02fb6910bddb",
+              "signature": "theorem GeneratorsAndStandardLength : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S),\n  let Obj",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/GeneratorsAndStandardLength-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.GeodesicAdditivity",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/GeodesicAdditivity.lean",
+              "sha256": "6d4a6b56bf38b872a314144e28d53d3b1e994c0077217f9d1f8546cb84da0473",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:6d4a6b56bf38b872a314144e28d53d3b1e994c0077217f9d1f8546cb84da0473",
+              "signature": "theorem GeodesicAdditivity : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  let W",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/GeodesicAdditivity-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.NormaliserChamberAction",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/NormaliserChamberAction.lean",
+              "sha256": "7a373536609dd86d30bb6dc50c91f1317287d5dd30d9da15c71fc0fe9de37cbe",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:7a373536609dd86d30bb6dc50c91f1317287d5dd30d9da15c71fc0fe9de37cbe",
+              "signature": "theorem NormaliserChamberAction : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  let W",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/NormaliserChamberAction-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.RelativeCone",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/RelativeCone.lean",
+              "sha256": "d396a88b3d1eb6ec5534711440ef4366849581590f6648c8268c57e47f143d73",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:d396a88b3d1eb6ec5534711440ef4366849581590f6648c8268c57e47f143d73",
+              "signature": "noncomputable def RelativeCone : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S), let Θ",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/RelativeCone-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.RelativeLocalFiniteness",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/RelativeLocalFiniteness.lean",
+              "sha256": "85a295cc7dd4f5c00785f1f6db36ba7559f28f6fa288ba3fd7d50fa92ef8144a",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:85a295cc7dd4f5c00785f1f6db36ba7559f28f6fa288ba3fd7d50fa92ef8144a",
+              "signature": "theorem RelativeLocalFiniteness : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  letI : Fintype S",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/RelativeLocalFiniteness-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.SimpleWallCrossings",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/SimpleWallCrossings.lean",
+              "sha256": "a0a632c83fc78e5b4257a62d2230123d81fd84a5e1d6080bc280c5d447d91d5b",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:a0a632c83fc78e5b4257a62d2230123d81fd84a5e1d6080bc280c5d447d91d5b",
+              "signature": "noncomputable def SimpleWallCrossings : (∀ (S : Type _) (W : Type _) [Group W] (M : CoxeterMatrix S) (cs : CoxeterSystem M W) (I : Set S) (a : S) (_ha : a ∉ I), let D : Set S",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/SimpleWallCrossings-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.StandardExpressions",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/StandardExpressions.lean",
+              "sha256": "d7acbb4c5dcc8e78b17f38cb2ffe9cb3579798ba630dd4d8c5b4681383fd5405",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:d7acbb4c5dcc8e78b17f38cb2ffe9cb3579798ba630dd4d8c5b4681383fd5405",
+              "signature": "noncomputable def StandardExpressions : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S) (I K : { L : Set S // ∃ g : W, Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj g)) (CoxeterSystem.parabolic cs L) = CoxeterSystem.parabolic cs J }) (w : (BrinkHowlettGroupoid cs J).Hom I K), Type _)",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/StandardExpressions-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.StandardFactorCount",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/StandardFactorCount.lean",
+              "sha256": "0bd3bc0008dd615666ece4ca00042b46e6558e73721b5ca067a7ebc7b1f7edcb",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:0bd3bc0008dd615666ece4ca00042b46e6558e73721b5ca067a7ebc7b1f7edcb",
+              "signature": "theorem StandardFactorCount : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S) (I K : { L : Set S // ∃ g : W, Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj g)) (CoxeterSystem.parabolic cs L) = CoxeterSystem.parabolic cs J }) (w : (BrinkHowlettGroupoid cs J).Hom I K), let roots : Set (Finsupp S Real)",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/StandardFactorCount-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.StandardGeodesicCorrespondence",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/StandardGeodesicCorrespondence.lean",
+              "sha256": "188d1a99ab9ebb002d9594ce2c9ddcf4206159373d11b0d59185e2c64707c94c",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:188d1a99ab9ebb002d9594ce2c9ddcf4206159373d11b0d59185e2c64707c94c",
+              "signature": "theorem StandardGeodesicCorrespondence : (∀ {S W : Type*} [Finite S] [Group W] {M : CoxeterMatrix S}\n  (cs : CoxeterSystem M W) (J : Set S),\n  let Obj",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/StandardGeodesicCorrespondence-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.TwoGeneratorMinimal",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/TwoGeneratorMinimal.lean",
+              "sha256": "d6b76a8c87fc09cb3004fa4e255aa0a57ba4d6b5e28b8887de29787b075202a8",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:d6b76a8c87fc09cb3004fa4e255aa0a57ba4d6b5e28b8887de29787b075202a8",
+              "signature": "theorem TwoGeneratorMinimal : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S),\n  let Obj",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/TwoGeneratorMinimal-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.UniversalBrinkHowlettCover",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/UniversalBrinkHowlettCover.lean",
+              "sha256": "5bec24ee4d24bbe7f15779e89d053bb1b8be0d99d27937460143a241236730d7",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:5bec24ee4d24bbe7f15779e89d053bb1b8be0d99d27937460143a241236730d7",
+              "signature": "theorem UniversalBrinkHowlettCover : (∀ {S : Type*} (M : CoxeterMatrix S) (J : Set S),\n  let W",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/UniversalBrinkHowlettCover-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.UniversalGenerators",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/UniversalGenerators.lean",
+              "sha256": "ca810210e61a00445113253684183d002e29ddfef01196a4219498e15cbaa93a",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:ca810210e61a00445113253684183d002e29ddfef01196a4219498e15cbaa93a",
+              "signature": "theorem UniversalGenerators : (∀ {S : Type*} [Finite S] (M : CoxeterMatrix S) (J : Set S),\n  let W",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/UniversalGenerators-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            },
+            {
+              "module": "Proofs.UniversalWallGroupoid",
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/Proofs/UniversalWallGroupoid.lean",
+              "sha256": "b4db1dda9919fbf5969e6779558fc6097c21fe359b49ae0015bbe60aff986d9d",
+              "revision": "working-tree on 1bdd7a76d6447fe84bc46aab09120f20292bf334; source-sha256:b4db1dda9919fbf5969e6779558fc6097c21fe359b49ae0015bbe60aff986d9d",
+              "signature": "noncomputable def UniversalWallGroupoid : (∀ {S W : Type*} [Group W] {M : CoxeterMatrix S} (cs : CoxeterSystem M W) (J : Set S), CategoryTheory.Groupoid { p : W × Set S // Set.image (fun u : W => u * p.1) (CoxeterSystem.parabolic cs J : Set W) = Set.image (fun u : W => p.1 * u) (CoxeterSystem.parabolic cs p.2 : Set W) ∧ CoxeterSystem.IsMinimalCosetRep cs p.2 p.1 })",
+              "evidence_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/evidence/UniversalWallGroupoid-compile.json",
+              "evidence_hash_matches_source": true,
+              "recorded_compile_ok": true
+            }
+          ],
+          "theorem_run_provenance": "These Proofs/*.lean files are present in the uncommitted working tree, rather than at the original source commit or a fabricated remote commit. Each record has its actual source SHA256 and matching compilation-evidence hash. All 22 recorded source/evidence hashes match. No source was rewritten here.",
+          "tracked_source_checks": [
+            {
+              "path": "ArtinNormalisers/Artin/ExactSequence.lean",
+              "sha256": "5db15f23bf713b20a25958569f9feea218926861089c12646d367cec33e460a1",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "ArtinNormalisers/Theorem18/Geometry.lean",
+              "sha256": "310a600d1d1a1b36aefa9190b2705d48f5115fd26e701a4569a7e791bad36098",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "ArtinNormalisers/Theorem18/NormalizerAction.lean",
+              "sha256": "54b0dc36cf3ef6c399119c8a641e759b1d0474bf94d650c208314f4c4d3c99aa",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "deligne/ArtinDeligne.lean",
+              "sha256": "1d49affc60bc0784d2b16513987a381cc18da81bde8f78d571a368fe90b3ff66",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "deligne/ArtinDeligne/Theorem18.lean",
+              "sha256": "6153e9ce05812013faae0917ee312192d6afc478c378c5819a9568a12ae118f8",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "landmarks/ArtinLandmarks/Dominant.lean",
+              "sha256": "408a97cc6f49b5868d5eafc6aae733b8ae26a1d314b26c81235f5bf493339da4",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "chambers/ArtinChambers/Dominant.lean",
+              "sha256": "b0169ce71bd68691d008f0cada853440277890063229c22880dfa4a64df8bef0",
+              "matches_requested_revision": true
+            },
+            {
+              "path": "chambers/ArtinChambers/RegularCriterion.lean",
+              "sha256": "eef56162de16884c14d288b0c8f4d19f451fbc35202d4bd903dff0cb4390dc51",
+              "matches_requested_revision": true
+            }
+          ],
+          "inherited_project_source_recheck": {
+            "count": 133,
+            "all_match_requested_revision": true,
+            "all_match_earlier_recorded_hashes": true,
+            "details": {
+              "path": "/tmp/lean-agent-YiO1za/repository-audit.json",
+              "sha256": "8b4a7530e4ef4260fcf52538685e53c42b641dbdeb7c3c267555ccc4434a76a6",
+              "bytes": 52166
+            }
+          },
+          "available_but_narrower": "realRelativeRegular_iff_stabilizer and Theorem 1.8 require finite M.Group. The actual dominant_fixed_iff and mem_relativeSubspace_iff_fixed declarations do not; use those for affine fixed-space/stabilizer arguments. UniversalBrinkHowlettCover has arbitrary-rank algebra but finite-rank geometry; AtomicMatsumoto is arbitrary-rank algebra; StandardGeodesicCorrespondence is finite-rank geometry.",
+          "complement_scope": "The old ArtinNormalisers.Theorem18.Complement is the complement in two copies of the FULL relative subspace; its definition has no nonspherical cone-interior restrictions. It matches the article product-cone space in spherical type only. Reuse its geometry and RelativeCone data; build the required nonspherical product-cone interface without substituting the old full-space Complement.",
+          "kpi_scope": "TauCeti.IsEilenbergMacLaneSpaceOne is IsAspherical ∧ Nonempty (FundamentalGroup X x ≃* G). It does not assert CW or finite CW type. The report’s finite-model and smooth-manifold CW obligations are additional.",
+          "placeholder_warning": "research-insights/ResearchProofs.lean was a generated-import placeholder at inspection; no four new endpoint proofs are inferred from it.",
+          "inherited_full_proof_provenance": {
+            "source_record": {
+              "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/overexpanded-prerequisite-plan.json",
+              "sha256": "cd69ec12e36e20acce12b2ed8b1e460ba203b8301b014e50581016b30c30f82b",
+              "bytes": 1340273
+            },
+            "json_pointer": "/investigation/existing_repository/full_inherited_provenance",
+            "roots": [
+              "ArtinNormalisers.Deligne5.theorem_1_8",
+              "ArtinNormalisers.Artin.lemma_2_8"
+            ],
+            "declaration_count": 48001,
+            "module_count": 1915,
+            "graph_sha256": "f15d25fb6510cd23a23b2fe3096b162f1e0c34817a443f5ccb7d61ddfdec8e4e",
+            "meaning": "Retained earlier exact declaration/module provenance for the unchanged original Theorem1.8/Lemma2.8 closure, not a fresh extraction of all 48001 declarations. Its 133 project sources were freshly rechecked against the requested pin and recorded hashes. Fresh trust-zero import checks cover the current checked endpoint environment.",
+            "third_party_revisions": {
+              "TauCetiProject/TauCeti": "62bbc0596dc3539d488232e4e924a338548ea0a9",
+              "openai/math": "4eaee87548250b2682affda7d05d947c05554bae",
+              "kangxyz/colib": "bac5cab53eb6526e366e861d289253ec81aa89f0",
+              "license": "Apache-2.0 for the inspected supplied license files; exact source-module provenance is retained above",
+              "status": "Existing reachable proof dependencies; not new independent proofs of report claims."
+            }
+          }
+        },
+        "verification": {
+          "toolchain": "leanprover/lean4:v4.36.0-rc2",
+          "mathlib_revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+          "available_reuse_check": {
+            "source": {
+              "path": "/tmp/lean-agent-YiO1za/InspectAvailable.lean",
+              "sha256": "b49bb0e7c126ecbd31aa032f03f16493ec9f047811aa2e9e22879a3834c3df55",
+              "bytes": 1930
+            },
+            "log": {
+              "path": "/tmp/lean-agent-YiO1za/inspect-available.log",
+              "sha256": "11f42593add4d0a8b0b62e53f01aed0b02fb2e2124fdfe2319cf81744ba0b6df",
+              "bytes": 25318
+            },
+            "command": "ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0-rc2 LEAN_PATH=<recorded local build paths> lean --trust=0 InspectAvailable.lean",
+            "exit_code": 0,
+            "meaning": "Imports all four required modules; checks actual types and directly re-exports existing exact sequence, spherical theorem, cone/local-finiteness, dominant/fixed-space and three theorem-run endpoints. No completed proof is reconstructed."
+          },
+          "required_import_check": {
+            "source": {
+              "path": "/tmp/lean-agent-YiO1za/RequiredImports.lean",
+              "sha256": "2d924d44dbaeff7a0d8724caf1f17d3c24c62f23506849a673303a1ca376dd4c",
+              "bytes": 136
+            },
+            "log": {
+              "path": "/tmp/lean-agent-YiO1za/required-imports.log",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "bytes": 0
+            },
+            "exit_code": 0,
+            "meaning": "Final all-four-import check, after the StandardGeodesicCorrespondence source and compiled module appeared."
+          },
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axiom_scope": "The printed axiom sets of Lemma2.8, Theorem1.8, RelativeLocalFiniteness, UniversalBrinkHowlettCover, AtomicMatsumoto, StandardGeodesicCorrespondence, dominant_fixed_iff and mem_relativeSubspace_iff_fixed contain only the standard three. No fresh mathematical axiom or sorry is introduced.",
+          "transient_access_discrepancy": {
+            "initial_error": "RequiredImports.lean:1:0: error: object file '/home/lazyinspirit/Projects/artin-tits-normalisers-lean/theorems13-14/.lake/build/lib/lean/Proofs/StandardGeodesicCorrespondence.olean' of module Proofs.StandardGeodesicCorrespondence does not exist",
+            "resolution": "At first inspection the StandardGeodesicCorrespondence .lean/.olean/evidence were absent, the proved ledger omitted it and PROJECT.md marked it pending. They became available in the external source repository during the investigation. The actual endpoint and evidence were then read and the complete import check rerun successfully. No unavailable proof or planned translation was substituted."
+          },
+          "new_main_proof_status": "This response is the requested JSON endpoint/dependency inventory. It does not assert that the four new endpoints have been proved in Lean. Their genuinely missing formal inputs are explicitly listed, rather than axiomatised. No translation-review or Step 5 closeout was launched."
+        },
+        "search": {
+          "mathlib": {
+            "repository": "https://github.com/leanprover-community/mathlib4",
+            "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+            "local_path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/.lake/packages/mathlib",
+            "searched": "Actual pinned Mathlib tree: filename searches for Coxeter, FreeGroup reduction, exterior algebra, group cohomology, Euler characteristic, coverings, homotopy groups and product fundamental groups; text searches for Orlik, Solomon, Salvetti and Mayer–Vietoris.",
+            "candidates": [
+              {
+                "module": "Mathlib.GroupTheory.FreeGroup.Reduce",
+                "declarations": [
+                  "FreeGroup.toWord_injective",
+                  "FreeGroup.toWord_mul",
+                  "FreeGroup.toWord_inv",
+                  "FreeGroup.reduce.sound",
+                  "FreeGroup.reduce.exact"
+                ],
+                "use": "Inspected candidate infrastructure for the infinite-dihedral free-group normaliser calculation; not used by a new main proof in this response."
+              },
+              {
+                "module": "Mathlib.LinearAlgebra.ExteriorAlgebra.Basic",
+                "use": "Candidate for OS algebra construction; not an arrangement singular-cohomology comparison."
+              },
+              {
+                "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+                "declarations": [
+                  "groupCohomology",
+                  "groupCohomologyIsoExt"
+                ],
+                "use": "Candidate derived-invariants infrastructure, not an established multiplicative topological comparison in this response."
+              },
+              {
+                "module": "Mathlib.Algebra.Homology.EulerCharacteristic",
+                "use": "Candidate algebraic Euler machinery; does not itself identify the report’s ordinary group Euler characteristic."
+              },
+              {
+                "module": "Mathlib.CategoryTheory.Sites.SheafCohomology.MayerVietoris",
+                "use": "A sheaf-cohomology result, with a different interface from the required singular-homology sequence."
+              }
+            ],
+            "negative_result": "No direct Orlik–Solomon/Salvetti or relative affine normaliser endpoint was found by these bounded searches. This is not a claim about all possible indirectly usable theorems."
+          },
+          "github": {
+            "queries": [
+              {
+                "url": "https://api.github.com/search/repositories?q=Orlik%20Solomon",
+                "total": 2,
+                "results": [
+                  "djuteau/MotivesForBiArrangements",
+                  "adamtopaz/OrlikSolomon"
+                ]
+              },
+              {
+                "url": "https://api.github.com/search/repositories?q=Artin%20language%3ALean",
+                "total": 8,
+                "results": [
+                  "JobPetrovcic/ArtinWedderburn",
+                  "Qiu233/Artin",
+                  "cadamcat/artin-primitive-roots-lean4",
+                  "jasondavies/spherical-artin-rinf",
+                  "Vlado-V/unconditional-artin-matthews",
+                  "frogscooper/artin-cat0-29",
+                  "lazyinspirit/artin-tits-normalisers-lean",
+                  "Ross-Truscott/MA4N1-Artin-Wedderburn"
+                ]
+              }
+            ],
+            "inspected_candidate": {
+              "repository": "https://github.com/adamtopaz/OrlikSolomon",
+              "revision": "1568c3994d24e53d39471ffe810cb076cfbccc8c",
+              "license": "Apache-2.0",
+              "declaration": "OrlikSolomon.MainTheorem.orlikSolomon",
+              "url": "https://github.com/adamtopaz/OrlikSolomon/blob/1568c3994d24e53d39471ffe810cb076cfbccc8c/OrlikSolomon/MainTheorem.lean#L1100",
+              "fresh_reading": "Downloaded pinned README, LICENSE and MainTheorem.lean. Read the README status/convention paragraphs and public orlikSolomon endpoint with its surrounding hypotheses. Did not review its proof or compile/port the project.",
+              "finding": "The public projective endpoint takes a supplied CohomologyTheory and excludes the empty projective arrangement. README explicitly says singular and l-adic instances remain conditional; its nonzero constructed characteristic-zero instance is algebraic de Rham. The prior investigation also inspected the ordinary affine interface OrlikSolomon.OrdinaryTheory.diagonalEquiv. None is silently substituted for rational singular cohomology of these topological spaces.",
+              "usage": "Inspected-only candidate. No import, port or new main-proof use; therefore absent from items.external and the actual-use external ledger."
+            },
+            "limits": "Repository search, not authenticated GitHub code search. Other hit-only repositories were not read, verified or used. The previous investigation’s broader recorded queries were reused as historical leads, not claimed as newly performed."
+          },
+          "checked_existing_candidates": {
+            "declarations": [
+              "TauCeti.IsAspherical.pi",
+              "FundamentalGroup.piMulEquiv",
+              "IsCoveringMap.isAspherical_totalSpace"
+            ],
+            "reading": "Their actual types were checked in the current import environment and are in inspect-available.log.",
+            "usage": "Candidates for new product/covering proofs. No new main-result proof consumes them in this response."
+          },
+          "inherited_search_record": {
+            "path": "/home/lazyinspirit/Projects/artin-tits-normalisers-lean/research-insights/evidence/overexpanded-prerequisite-plan.json",
+            "sha256": "cd69ec12e36e20acce12b2ed8b1e460ba203b8301b014e50581016b30c30f82b",
+            "json_pointer": "/investigation/search",
+            "meaning": "The earlier bounded GitHub and local-search observations remain provenance leads. Fresh observations above supersede its historical HTTP-access and missing-module limitations."
+          }
+        },
+        "genuinely_missing_formal_inputs": [
+          {
+            "area": "Rational arrangement and group cohomology",
+            "affects": [
+              "NormalizerCohomologyFromRestrictedLattice"
+            ],
+            "missing": "An unconditional Lean rational singular-cohomology Orlik–Solomon comparison with the winding-class action, a multiplicative group/classifying-space comparison, and the finite-cover invariant-ring bridge. The searched OrlikSolomon project supplies substantial conditional theory/de Rham infrastructure, not the required singular instance. The fixed-lattice character formula also needs an applicable formal proof or a proved replacement, not an axiom."
+          },
+          {
+            "area": "Finite models, homology and Euler characteristic",
+            "affects": [
+              "NormalizerCohomologyFromRestrictedLattice",
+              "SphericalNormalizerEulerCharacteristic"
+            ],
+            "missing": "The existing Theorem 1.8 is an actual higher-asphericity/π₁ theorem; its TauCeti K(G,1) predicate contains no CW-type or finite-CW witness. The finite equivariant Salvetti and quotient comparison, finite-model cohomology/Euler bridges and the required homological interfaces must be formally supplied. A sheaf-theoretic Mayer–Vietoris theorem alone does not discharge the singular-homology statement. No finite CW conclusion for the retract F is assumed."
+          },
+          {
+            "area": "Affine normalization and punctured-line topology",
+            "affects": [
+              "AffineRelativeGeometricPartialResults",
+              "PartialProductFamilyNormalizerSolution"
+            ],
+            "missing": "Reuse RelativeCone, RelativeLocalFiniteness, actual representation/dual action, mem_relativeSubspace_iff_fixed and dominant_fixed_iff. Public matching formal endpoints for the report’s positive affine radical/alcove-slice tiling, finitely punctured disk spine and integral meridian obstruction were not located in the inspected completed library. These remain proof obligations; library markdown is mathematical source text, not an imported Lean theorem."
+          },
+          {
+            "area": "Classical affine asphericity and ordinary comparison",
+            "affects": [
+              "PartialProductFamilyNormalizerSolution"
+            ],
+            "missing": "No checked Lean implementation of Paolini–Salvetti Theorem 8.15 with the matching ordinary-space/canonical product-cone comparison was found. Neither the verified spherical Theorem 1.8, UniversalBrinkHowlettCover, AtomicMatsumoto nor StandardGeodesicCorrespondence supplies that affine topology. The classical paper/report contract must not be asserted as a fresh axiom."
+          },
+          {
+            "area": "Products, normal forms and CW type",
+            "affects": [
+              "PartialProductFamilyNormalizerSolution"
+            ],
+            "missing": "Use existing group, FreeGroup, product π₁/asphericity and covering APIs where their actual types match; prove the presentation/parabolic/normaliser map identifications and cone/quotient-cover product comparisons. The stronger report convention additionally requires CW type. No matching checked smooth-triangulation export was found in the bounded search. The required new lemmas belong inside these four proofs rather than being promoted to additional main endpoints."
+          }
+        ],
+        "unresolved_and_excluded": [
+          {
+            "claim": "General relative Conjecture 1.10",
+            "source": {
+              "url": "https://arxiv.org/pdf/2509.21915v3",
+              "locator": "Conjecture 1.10, PDF p.4, referring to Theorem 1.8 and (1.5)–(1.7), p.3"
+            },
+            "treatment": "Question/status context only; never a logical supplier."
+          },
+          {
+            "claim": "Nonempty-proper-J irreducible affine Artin normaliser/covering extension identification, including maximal J Artin self-normalisation",
+            "source": {
+              "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions",
+              "locator": "Research question 01, Research question; Numbered argument 6, 9–10; Remaining gaps"
+            },
+            "treatment": "Unresolved in the report. The proved maximal-J equivalence is included, but the Artin equality is not asserted true."
+          },
+          {
+            "claim": "Asphericity of normalized relative affine arrangements when |S∖J|≥3",
+            "source": {
+              "url": "https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions",
+              "locator": "Research question 01, Author and reviewer gaps; Remaining gaps"
+            },
+            "treatment": "Not supplied by ordinary affine asphericity or by the rank-three upstairs argument."
+          },
+          {
+            "claim": "OpenAI mathematics release overview entry 254",
+            "source": {
+              "url": "https://github.com/openai/math/blob/main/overview.tex",
+              "locator": "resultentry{254}, Classifying spaces and geometric obstructions for Artin groups"
+            },
+            "treatment": "Historical report/search status lead only. No fresh manuscript reading, formalization verification or relative theorem is claimed or used."
+          }
+        ],
+        "defect_corrections_retained": [
+          {
+            "id": "pdf-normaliser-surjectivity-proof",
+            "locator": "Lemma 2.8, PDF p.6",
+            "treatment": "Reuse actual Artin.lemma_2_8 and its proved lift/surjectivity; do not use surjectivity of A→W alone."
+          },
+          {
+            "id": "pdf-unrestricted-finite-cw",
+            "locator": "Remark 3.27, PDF p.13",
+            "treatment": "Retain general Salvetti homotopy model without general finiteness. Finite-model assertions here are spherical; include both nonspherical infinite-homology examples."
+          },
+          {
+            "id": "pdf-d4-normaliser-freeness",
+            "locator": "§7.2.1, PDF p.29",
+            "treatment": "The free acting group is the quotient N(W,J), not the full normaliser."
+          },
+          {
+            "id": "pdf-d4-second-braid",
+            "locator": "§7.2.1, PDF p.30, second braid before (7.2)",
+            "treatment": "Retain corrected s·tv·st=tv·st·v if that example is used; its atomic word is not needed as a cohomology premise."
+          },
+          {
+            "id": "pdf-lemma35-boundary-inferences",
+            "locator": "Lemma 3.5 proof, PDF p.8",
+            "treatment": "Use the proved separation/local-finiteness supplier; do not assume a nonempty negative-coordinate set for an arbitrary nontrivial closed-chamber representative."
+          },
+          {
+            "id": "pdf-prop36-ambient-ball-inference",
+            "locator": "Proposition 3.6 proof, PDF p.9",
+            "treatment": "Use the completed RelativeLocalFiniteness theorem and its relative balls; no ambient-boundary-ball assumption."
+          },
+          {
+            "id": "pdf-wall-root-characterisation",
+            "locator": "Paragraph after (3.15), PDF p.10",
+            "treatment": "Use the completed longest-element crossing definition; omit the defective auxiliary root inclusion."
+          },
+          {
+            "id": "pdf-adjacency-uniqueness-wording",
+            "locator": "Proposition 3.17, PDF p.11",
+            "treatment": "Uniqueness is for the indices describing the specified common wall, not the subset equality alone."
+          },
+          {
+            "id": "pdf-prop46-left-descent-typo",
+            "locator": "Proposition 4.6(1) proof, PDF p.16",
+            "treatment": "Left descent uses ℓ(s_j y)<ℓ(y); completed theorem-run interfaces are reused."
+          },
+          {
+            "id": "pdf-ribbon-distinct-indices",
+            "locator": "Remark 5.7, (5.8), Lemma 5.9, PDF p.22",
+            "treatment": "Retain a≠b for the two-expression clause; on the diagonal the lcm is the single ribbon."
+          }
+        ],
+        "exact_contextual_attribution": [
+          {
+            "url": "https://arxiv.org/pdf/2509.21915v3",
+            "locator": "Theorem 1.8, PDF p.3; Theorem 6.7 and (6.8), p.26; Corollary 6.14 and Remark 6.15, p.27",
+            "scope": "Original spherical normaliser extension, higher asphericity and finite-model context, not the new cohomology/Euler conclusions."
+          },
+          {
+            "url": "https://arxiv.org/pdf/2509.21915v3",
+            "locator": "§7, especially §7.1, PDF p.27; Figure 1 and its caption, p.28",
+            "scope": "Original trivalent D4/J={2} roots, relative dimension three, seven distinct hyperplanes and 32 chambers. The report supplies its sign-action/lattice/cohomology calculations; those receive no invented article theorem number."
+          },
+          {
+            "url": "https://arxiv.org/pdf/2509.21915v3",
+            "locator": "Theorem 1.3 (=4.7), PDF pp.2,16–17; Theorem 1.4 (=4.21), pp.3,20; Lemma 4.10 and (4.11)–(4.12), p.18",
+            "scope": "Existing universal Brink–Howlett, atomic Matsumoto and standard/geodesic endpoints. Their exact formal scopes are recorded separately, particularly finite rank for geometric clauses."
+          },
+          {
+            "url": "https://arxiv.org/pdf/2509.21915v3",
+            "locator": "Conjecture 1.10, PDF p.4",
+            "scope": "Attribution of the question addressed only partially by report Potential solution 01."
+          }
+        ],
+        "write_and_remote_policy": {
+          "writes": "Only files in /tmp/lean-agent-YiO1za were created or edited by this investigation.",
+          "remote_mutations": false,
+          "push_or_publish": false,
+          "spawned_agents": false,
+          "source_repository_policy": "Inspected read-only. Source changes observed during the investigation belonged to the externally maintained repository; none was made by this process.",
+          "step5": "Deferred as requested. No related run was advanced or closed."
+        }
+      }
+    },
+    "translations": {
+      "NormalizerQuotients": {
+        "type": "(I : Type) → (M : CoxeterMatrix I) → (J : Set I) → Prod Type (Prod Type (Subgroup (ArtinNormalisers.Artin.normalizerQuotient M J)))",
+        "value": "fun (I : Type) (M : CoxeterMatrix I) (J : Set I) => (ArtinNormalisers.Artin.coxeterNormalizerQuotient M J, ArtinNormalisers.Artin.normalizerQuotient M J, ArtinNormalisers.Artin.pureNormalizerImage M J)",
+        "source": "article",
+        "sourceReason": "The article defines these quotients in (1.2), PDF p.1, and the pure normalizer image in (1.7), PDF p.3, with standard generated parabolics in §2.3. Checked input.defectReport, https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects, via its local Markdown copy: no finding marks these definitions defective. The finding pdf-normaliser-surjectivity-proof concerns the proof of Lemma 2.8, not this definition. The reused declarations use the presentation-defined Coxeter and Artin groups, standard parabolics, setwise conjugation normalizers, and the quotient image of the pure subgroup intersection; no spherical hypothesis is imposed."
+      },
+      "FiniteHomologyEulerInterfaces": {
+        "type": "let H : Nat → CategoryTheory.Functor TopCat.{0} (ModuleCat.{0} Rat) :=\n  fun n => (AlgebraicTopology.singularHomologyFunctor (ModuleCat.{0} Rat) n).obj (ModuleCat.of Rat Rat);\nlet bounded : TopCat.{0} → Prop := fun X =>\n  (∀ n : Nat, Module.Finite Rat ((H n).obj X)) ∧\n  ∃ N : Nat, ∀ n : Nat, N < n → CategoryTheory.Limits.IsZero ((H n).obj X);\nlet finiteModel : TopCat.{0} → Prop := fun X =>\n  ∃ K : TopCat.{0}, ∃ c : Topology.CWComplex (Set.univ : Set K),\n    letI : Topology.CWComplex (Set.univ : Set K) := c;\n    Topology.CWComplex.Finite (Set.univ : Set K) ∧\n      Nonempty (ContinuousMap.HomotopyEquiv X K);\nlet betti : TopCat.{0} → Nat → Nat :=\n  fun X n => Module.finrank Rat ((H n).obj X);\nlet poincare : TopCat.{0} → Polynomial Int :=\n  fun X => finsum (fun n : Nat => Polynomial.monomial n (Int.ofNat (betti X n)));\nlet euler : TopCat.{0} → Int :=\n  fun X => finsum (fun n : Nat => (-1 : Int) ^ n * Int.ofNat (betti X n));\nlet isKOne := fun (G : Type) [Group G] (X : TopCat.{0}) =>\n  PathConnectedSpace X ∧ ∃ x : X,\n    Nonempty (MulEquiv (FundamentalGroup X x) G) ∧\n    ∀ n : Nat, 2 ≤ n → Subsingleton (HomotopyGroup.Pi n X x);\n((∀ (n : Nat) (X : TopCat.{0}),\n    (H n).map (CategoryTheory.CategoryStruct.id X) =\n      CategoryTheory.CategoryStruct.id ((H n).obj X)) ∧\n (∀ (n : Nat) (X Y Z : TopCat.{0}) (f : TopCat.Hom X Y) (g : TopCat.Hom Y Z),\n    (H n).map (CategoryTheory.CategoryStruct.comp f g) =\n      CategoryTheory.CategoryStruct.comp ((H n).map f) ((H n).map g)) ∧\n (∀ (n : Nat) (X Y : TopCat.{0}) (f g : TopCat.Hom X Y),\n    Nonempty (TopCat.Homotopy f g) → (H n).map f = (H n).map g) ∧\n (∀ (n : Nat) (X Y : TopCat.{0}) (e : ContinuousMap.HomotopyEquiv X Y),\n    CategoryTheory.IsIso ((H n).map (TopCat.ofHom e.toFun)))) ∧\n(∀ X : TopCat.{0}, finiteModel X → bounded X) ∧\n(∀ (X : TopCat.{0}) (A B : Set X),\n  IsOpen A → IsOpen B → A ∪ B = Set.univ →\n  let I : TopCat.{0} := TopCat.of {x : X // x ∈ A ∩ B};\n  let TA : TopCat.{0} := TopCat.of A;\n  let TB : TopCat.{0} := TopCat.of B;\n  let i : TopCat.Hom I TA := TopCat.ofHom (ContinuousMap.inclusion Set.inter_subset_left);\n  let j : TopCat.Hom I TB := TopCat.ofHom (ContinuousMap.inclusion Set.inter_subset_right);\n  let a : TopCat.Hom TA X := TopCat.ofHom ⟨Subtype.val, continuous_subtype_val⟩;\n  let b : TopCat.Hom TB X := TopCat.ofHom ⟨Subtype.val, continuous_subtype_val⟩;\n  let alpha := fun n : Nat =>\n    LinearMap.prod (ModuleCat.Hom.hom ((H n).map i)) (-(ModuleCat.Hom.hom ((H n).map j)));\n  let beta := fun n : Nat =>\n    LinearMap.coprod (ModuleCat.Hom.hom ((H n).map a)) (ModuleCat.Hom.hom ((H n).map b));\n  ∃ delta : (n : Nat) → ((H (n + 1)).obj X) →ₗ[Rat] ((H n).obj I),\n    Function.Surjective (beta 0) ∧\n    ∀ n : Nat,\n      LinearMap.range (alpha n) = LinearMap.ker (beta n) ∧\n      LinearMap.range (beta (n + 1)) = LinearMap.ker (delta n) ∧\n      LinearMap.range (delta n) = LinearMap.ker (alpha n)) ∧\n(∀ (X : TopCat.{0}) (c : Topology.CWComplex (Set.univ : Set X)),\n  letI : Topology.CWComplex (Set.univ : Set X) := c;\n  Topology.CWComplex.Finite (Set.univ : Set X) →\n    euler X = finsum (fun n : Nat =>\n      (-1 : Int) ^ n * Int.ofNat (Nat.card (Topology.RelCWComplex.cell (Set.univ : Set X) n)))) ∧\n(∀ (X Y : TopCat.{0}), finiteModel X → finiteModel Y →\n  Nonempty (ContinuousMap.HomotopyEquiv X Y) → euler X = euler Y) ∧\n(∀ X : TopCat.{0}, bounded X →\n  (∀ n : Nat, AddMonoidAlgebra.coeff (poincare X) n = Int.ofNat (betti X n)) ∧\n  Polynomial.eval (-1 : Int) (poincare X) = euler X) ∧\n(let Hextended : Int → TopCat.{0} → ModuleCat.{0} Rat := fun k X =>\n    match k with\n    | Int.ofNat n => (H n).obj X\n    | Int.negSucc _ => ModuleCat.of Rat (Fin 0 → Rat);\n  ∀ X : TopCat.{0}, CategoryTheory.Limits.IsZero (Hextended (-1) X)) ∧\n(∀ (G : Type) [Group G],\n  (∃ X : TopCat.{0}, finiteModel X ∧ isKOne G X) →\n  ∃! c : Int, ∀ X : TopCat.{0}, finiteModel X → isKOne G X → euler X = c)",
+        "value": null,
+        "source": "portal",
+        "sourceReason": "The selected item FiniteHomologyEulerInterfaces has no original article endpoint (item.article is null). The user explicitly directs use of the Alphabeta report as the original source for new results: https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/open-questions-and-potential-solutions, Research insight 02, Immediate dependencies homology-functoriality-and-finiteness, mayer-vietoris, euler-characteristic and betti-polynomial-convention. Checked input.defectReport at https://alphabetamath.cc/research-portal/artin-tits-normalisers-2509-21915/prerequisite-omissions-and-potential-defects: finding pdf-unrestricted-finite-cw, Remark 3.27 (PDF p.13), rejects the inference from local finiteness to finite CW type. Its exact correction is: “Keep the Salvetti homotopy model in general; assert its finiteness for a finite relative arrangement, in particular in spherical type.” The translation therefore requires an actual finite CW homotopy model for the homological finiteness conclusion and makes no finite-CW inference from local finiteness or from being a retract. The group Euler convention is expressed by the unique integer shared by all finite classifying models; the homology and polynomial conventions are ordinary, unreduced ones, with H_{-1}=0."
+      }
+    }
+  },
+  "answer": {
+    "accept": true,
+    "reasons": "The portal is the applicable source because item.article is null and the user explicitly directs its use. Independently checked Research insight 01, D-os-definition and the stated action convention. The translation preserves finite, distinct, proper central hyperplanes, codimension-based dependence, alternating exterior-boundary relations, the rational quotient algebra and grading, the generator-permutation action, and the fixed graded subalgebra. Surjectivity and the exact kernel specify the quotient faithfully as a presentation predicate. The supplied defect report was available and contains no finding concerning this definition. No mathematical changes, missing assumptions, circularity or unsupported source claims were found."
+  }
+}

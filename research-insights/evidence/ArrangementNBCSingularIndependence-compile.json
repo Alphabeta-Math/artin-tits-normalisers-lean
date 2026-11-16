@@ -1,0 +1,28 @@
+{
+  "source_sha256": "64ea1f60ca5b6b331c30384186c76d1c45ae4fb25202a4bc97d6f3ed9f1be5c6",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/ArrangementNBCSingularIndependence.olean",
+      "ResearchProofs/ArrangementNBCSingularIndependence.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/ArrangementNBCSingularIndependence-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 1,
+    "output": "ResearchProofs/ArrangementNBCSingularIndependence.lean:148:1: error(lean.unknownIdentifier): Unknown identifier `null`\n"
+  },
+  "axioms": {
+    "code": 1,
+    "output": "Compilation failed; no axiom audit."
+  },
+  "ok": false
+}

@@ -1,0 +1,28 @@
+{
+  "source_sha256": "3c14fba46f39e5f44a36e94e8ad9c27ad825103ee122af1041368c7ab1000439",
+  "commands": [
+    [
+      "lake",
+      "env",
+      "lean",
+      "-o",
+      ".lake/build/lib/lean/ResearchProofs/AlgebraicNormalizerExactSequence.olean",
+      "ResearchProofs/AlgebraicNormalizerExactSequence.lean"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "evidence/AlgebraicNormalizerExactSequence-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'AlgebraicNormalizerExactSequence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true
+}

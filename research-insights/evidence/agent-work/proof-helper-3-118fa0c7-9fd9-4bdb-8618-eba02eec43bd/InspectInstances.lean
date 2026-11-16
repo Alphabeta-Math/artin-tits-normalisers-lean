@@ -1,0 +1,8 @@
+import TopologicalReduction
+#synth DiscreteTopology (ConnectedComponents Real)
+#check TopologicalSpace.Opens.instChartedSpace
+#check TopologicalSpace.Opens.instIsManifoldSubtypeMem
+#check local_compact_nhds
+#check ChartedSpace.secondCountable_of_sigmaCompact
+#check sigmaCompactSpace_of_locallyCompact_secondCountable
+#check ParacompactSpace.locallyFinite_refinement

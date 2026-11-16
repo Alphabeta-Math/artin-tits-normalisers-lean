@@ -1,0 +1,2 @@
+import ResearchProofs.SingularComplexCupAlgebra
+#print axioms SingularComplexCupAlgebra
